@@ -1,0 +1,115 @@
+
+-------------------------------------------------
+Use these 8 powerful prompts to prepare professional presentations in minutes
+
+1. TURN YOUR THESIS INTO A DEFENCE PRESENTATION
+Prompt:
+Act as an experienced postgraduate supervisor and academic presentation designer.
+Read my attached thesis and prepare a professional 15-slide presentation for a 20-minute thesis defence.
+Organise the presentation around the research background, problem statement, research gap, objectives, methodology, major findings, discussion, contribution to knowledge, limitations, recommendations and conclusion.
+Allocate more presentation time to my original findings and contribution.
+Use a clean 16:9 layout with consistent typography, strong visual hierarchy and minimal text.
+Recreate relevant charts using the exact data from my thesis.
+Include speaker notes for every slide, suggested speaking time and likely examiner questions.
+Provide a downloadable PowerPoint file.
+Do not invent findings, references or methodological details.
+
+2. TURN A RESEARCH PAPER INTO A CONFERENCE PRESENTATION
+Prompt:
+Act as an academic conference presentation specialist in [discipline].
+Convert my attached research paper into a compelling 10-slide presentation for a 12-minute oral conference session.
+Identify the central research question, strongest evidence and most important contribution.
+Structure the presentation as a coherent scientific narrative, moving from the unresolved problem to the findings and their implications.
+Prioritise original figures, clearly labelled charts and concise explanations.
+Use informative slide titles that communicate the main finding of each slide.
+Prepare natural speaker notes, smooth verbal transitions and a strong closing statement.
+Include a final reference slide and five potential audience questions with evidence-based responses.
+
+3. CREATE A COMPLETE UNIVERSITY LECTURE
+Prompt:
+Act as a university lecturer and instructional designer specialising in [subject].
+Develop a comprehensive presentation on [topic] for [academic level] students.
+The lecture should last [duration] minutes.
+Begin with measurable learning outcomes and assess the prior knowledge students are expected to have.
+Organise the content progressively from foundational concepts to more advanced applications.
+Include relevant examples, practical demonstrations, diagrams, case studies, common misconceptions and interactive questions.
+Introduce a short knowledge check after every major section.
+Conclude with a summary, five assessment questions, an answer guide and recommended further reading.
+Provide detailed lecturer notes and verified references for academic content.
+Generate the completed slide deck.
+
+4. TURN A WORD DOCUMENT OR PDF INTO PROFESSIONAL SLIDES
+Prompt:
+Analyse the attached document and identify its main arguments, essential evidence, important statistics and actionable recommendations.
+Convert it into a professional presentation of [number] slides for [target audience].
+Avoid copying entire paragraphs from the document.
+Compress each major idea into a concise visual message supported by the most relevant evidence.
+Use comparison tables, process diagrams, timelines and charts where appropriate.
+Maintain consistent spacing, alignment, typography and visual hierarchy.
+Place detailed explanations in speaker notes.
+Include the original page or section number supporting each important claim.
+Flag contradictory information and missing evidence before producing the final presentation.
+Provide both a PowerPoint and PDF version.
+
+5. CREATE A DATA-DRIVEN PRESENTATION FROM EXCEL
+Prompt:
+Act as a senior data analyst and business intelligence presentation specialist.
+Examine the attached Excel workbook and identify the most important trends, changes, relationships, outliers and performance indicators.
+Check the dataset for missing values, inconsistent formats, duplicate records and calculation errors.
+Explain how any identified issues affect interpretation.
+Create a professional presentation for [target audience] using appropriate visualisations.
+Use line charts for trends, bar charts for comparisons and scatter plots where relationships between numerical variables are relevant.
+Label axes, units, sample sizes and reporting periods clearly.
+Use accurate scales and avoid misleading visualisations.
+Include the calculation behind each major numerical claim and provide a separate summary of limitations.
+Create a downloadable PowerPoint presentation.
+
+6. PREPARE A WINNING BUSINESS PITCH PRESENTATION
+Prompt:
+Act as an experienced business strategist and investor pitch deck designer.
+Develop a professional 12-slide pitch deck for my business, [business description], targeting [investor or funding organisation].
+Cover the customer problem, proposed solution, target market, market opportunity, business model, competitive landscape, competitive advantage, marketing strategy, existing traction, financial projections, team and funding request.
+Use credible and verifiable market data.
+Separate historical business performance from assumptions and future projections.
+Develop realistic financial scenarios using the information I supply.
+Explain how the requested funding will be allocated and what milestones it is expected to achieve.
+Include concise speaker notes and anticipate 10 challenging questions an investor may ask.
+Never invent customers, revenue, partnerships or market statistics.
+
+7. PREPARE A RESEARCH GRANT PRESENTATION
+Prompt:
+Act as an experienced research funding evaluator and scientific presentation consultant.
+Review my attached research proposal and the official funding call.
+Create a presentation aligned with the funder's published evaluation criteria.
+Explain the research problem, scientific rationale, novelty, objectives, methodology, work packages, expected outcomes, impact, implementation capacity and budget justification.
+Develop a clear project timeline and a visual representation of the relationship between activities, deliverables and outcomes.
+Identify major implementation risks and appropriate mitigation measures.
+Emphasise how the proposed research addresses the funder's priorities.
+Include a final slide explaining why the project deserves funding.
+Prepare speaker notes and possible evaluator questions based on weaknesses in my proposal.
+Provide an editable PowerPoint file wherever supported.
+
+8. REDESIGN AN EXISTING BORING PRESENTATION
+Prompt:
+Act as a senior presentation designer and visual communication specialist.
+Review my attached PowerPoint presentation slide by slide.
+Identify excessive text, weak visual hierarchy, inconsistent formatting, poor colour choices, unnecessary decoration, misleading charts and unclear messages.
+Redesign the presentation using a minimalist professional style.
+Use a consistent colour palette, readable fonts, appropriate white space and strong contrast.
+Give each slide one central message.
+Convert complex paragraphs into diagrams, comparisons, timelines or properly structured visual summaries.
+Preserve all original facts, numerical values, references and essential technical terminology.
+Move supporting details into speaker notes where appropriate.
+Check the final presentation for overlapping elements, alignment problems, missing labels and inconsistent formatting.
+Provide a downloadable redesigned presentation and a short summary of the improvements made.
+
+ACADEMIC CAVEAT
+Always verify the content, references, figures and numerical values in AI-generated academic presentations.
+Check the final exported slides before presenting, as some visual elements may become static images in PowerPoint.
+Most importantly, understand everything you intend to present. Your examiners will be asking you the questions.
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
