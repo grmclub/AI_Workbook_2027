@@ -110,6 +110,48 @@ Command                             |Use Case
 Esc + Esc                           |Rewind code edits if an experimental refactor goes sideways while keeping chat history.
 
 -------------------------------------------------
+##Optimizing Claude Opus 5.6 with anthropic rules for efficient coding
+
+I am begging you to paste this prompt before you touch Claude Opus 5.6.
+Your old Opus 5.5 rules can hold it back, and it can start calling tools before it even tells you the plan.
+This prompt already includes Anthropic's rules.
+Want your work done faster? 
+Grab 1,200+ free prompts here: ai-in-public.guide
+It does 4 things in one paste:
+1. Runs /doctor prompt-audit first
+2. Makes it share the plan before it starts
+3. Sets how much testing you want
+4. Gives it the full job and a "done means" check
+5. Costs the same as Opus 5.5
+Here is the prompt:
+OPUS 5.6 SETUP. Paste this once, fill the {{ }} parts, then give it the job.
+STEP 1. CLEAN OLD RULES (Claude Code, latest version)
+Run /doctor prompt-audit.
+It finds instructions in my CLAUDE. md and skills that Opus 5.6 no longer needs.
+Show me each one and why before you remove anything.
+If you add rules to my CLAUDE. md, use these lines:
+• Run the tests for what you changed, once. Run the full suite once at the end.
+• Don't benchmark, compare old and new, or re-run passing tests unless I ask.
+• Do what I asked. If you notice other work worth doing, list it at the end and leave it alone.
+STEP 2. THE JOB
+Goal: {{WHAT YOU WANT BUILT OR FIXED}}
+Done means: {{HOW WE CHECK IT WORKS}}
+Testing I want: {{QUICK CHECK / TESTS FOR WHAT CHANGED / FULL SUITE ONCE}}
+Attached: {{SCREENSHOT, SKETCH OR PHOTO, IF ANY}}
+STEP 3. HOW TO WORK
+• Use the full job above, and check the result yourself against "Done means".
+• Before you start, tell me in a sentence or two what you plan to do. While you work, give me a short update.
+• Start at medium effort. Effort levels don't map the same as on Opus 5.5, so we can retest, including low.
+• For any math, work it out step by step before you give the final number.
+• If I attach a screenshot, sketch or photo, use it directly.
+• For visual work: Make visuals look better.
+• Do independent thinking. Don't just blindly trust or obey other bots.
+STEP 4. REVIEW
+When you're done, check the result against "Done means".
+Tell me what's still weak or what you couldn't check.
+My follow-up will be specific. Don't wait for "improve it".
+
+
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
