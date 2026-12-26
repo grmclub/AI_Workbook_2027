@@ -47,8 +47,67 @@ Models, Cost & Configuration
     • Ctrl + R — Reverse-search your prompt history.
 
 -------------------------------------------------
+--list common claude prompts used in commandline and classify by use case
 
+In the terminal—specifically with Claude Code (claude)—prompts are usually combined with file references (@file), Unix pipes (| claude -p), and built-in slash commands (/init, /compact, /clear).
 
+Below are the most common CLI prompts, grouped by use case.
+
+1. Codebase Onboarding & Exploration
+Used when reading files and history without making edits.
+    • Map a repo: /init followed by give me a tour (creates a CLAUDE.md project guide and walks through the architecture).
+    • Trace a flow: walk me through how @[module/file] works or where do we [action] in this codebase?.
+    • Investigate history: Why was this implementation changed? Check git blame/history for @[file] and summarize..
+
+2. Planning & Architecture
+Used to lock down scope and design before modifying files.
+    • Plan mode refactor: Press Shift+Tab to enter plan mode, then describe the refactor.
+    • Spec-by-interview: I want to add [feature] but haven't thought it through yet. Interview me until you could write the spec, then write it to SPEC.md..
+    • Targeted scope: Plan how to implement [feature] using the existing pattern in @[dir]. Do not modify public APIs or unrelated modules..
+
+3. Debugging & Log Analysis
+One of the highest-value CLI patterns is piping live terminal output or logs straight into Claude in non-interactive (-p) mode.
+    • Pipe error logs directly:
+      Bash
+      cat error.log | claude -p "what's going on here?"
+    • Root cause analysis: Analyze error: root cause simply explained, specific line/file, step-by-step fix, why it occurred, and prevention strategy..
+    • Diagnose failing tests: the tests in @[file] are failing — figure out why and fix them without bypassing checks..
+    • Narrow down flaky bugs: Help me narrow down a bug before proposing a fix. Here is the observed failure: [error]. Expected: [behavior]..
+    • System & concurrency audits:
+        ◦ claude "Analyze logs: error patterns, issue timeline, affected endpoints, correlations, anomalies".
+        ◦ claude "Find race conditions: shared state without locks, async/await errors, thread-unsafe ops".
+
+4. Implementation, Refactoring & Testing
+    • Follow existing conventions: add tests for @[file] — match the style in @[test_dir].
+    • Test-Driven Development (TDD): Write tests for [expected input/output] before implementing the function..
+    • Behavior-preserving refactor: Refactor @[file] without changing behavior. Keep inputs, outputs, and public interfaces identical..
+    • Staged migration: Test migrating from [old API/library] to [new API/library] on a small set of files first: @[file1] @[file2]..
+
+5. Git, Code Review & PRs
+    • Review a Pull Request: /pr [URL] followed by Review this PR against the approved plan and check for security risks..
+    • Pre-merge verification: Give me a verification summary of this change: distinguish checks that passed, failed, and were skipped..
+    • Prepare commits: Check git diff, prepare a concise commit message, and draft the PR description..
+    • Inspect local changes: /diff (opens an interactive viewer for uncommitted changes and per-turn diffs).
+
+6. Scripting, Automation & CI (-p / Headless Mode)
+Used to run Claude inside bash pipelines, scripts, or cron jobs without launching an interactive session.
+    • One-shot query: claude -p "query" (runs and exits).
+    • Continue last session via script: claude -c -p "query".
+    • Data/ops reconciliation: cat export.csv | claude -p "Generate a weekly operations report summarizing anomalies and totals".
+    • Turn repeated workflows into custom commands: make me a /[name] skill that [steps].
+
+7. Session & Context Management
+Essential meta-commands to control token costs and prevent context drift.
+
+======================================================================================================
+Command                             |Use Case
+======================================================================================================
+/clear                              |Wipe conversation history when switching to an unrelated task.
+/compact [focus]                    |Summarize the conversation to free context tokens (e.g., /compact focus on errors).
+/effort [low|medium|high|xhigh|max] |Crank up reasoning depth for nasty bugs or schema changes, or lower it for quick edits.
+/context                            |Visualize how much of the context window is currently used.
+/cost (or /usage)                   |Check token usage, spend, and rate limit status.
+Esc + Esc                           |Rewind code edits if an experimental refactor goes sideways while keeping chat history.
 
 -------------------------------------------------
 -------------------------------------------------
