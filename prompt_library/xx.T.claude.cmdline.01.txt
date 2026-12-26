@@ -47,32 +47,7 @@ Models, Cost & Configuration
     • Ctrl + R — Reverse-search your prompt history.
 
 -------------------------------------------------
-### Understanding Claude and Prompt Engineering
 
-Claude is an AI assistant developed by Anthropic that processes natural language and vast amounts of data using a token-based system. To get the best results, users should follow a five-part prompt structure:
-
-- **Role:** Assign a specific persona (e.g., "Act as a biology tutor").
-- **Task:** Define the clear objective.
-- **Context:** Provide relevant background information.
-- **Format:** Specify how the answer should be presented (e.g., table, web page).
-- **Goal:** State the desired outcome.
-
-### Practical Applications of Claude
-
-- **Academic Study:** Claude can organize large volumes of notes into study plans, summarize complex topics, and create interactive testing scenarios. Users should split files over 100 pages to ensure the AI can process images and diagrams.
-- **Career Development:** When job hunting, Claude can compare a CV against a specific job description to highlight missing qualifications and suggest improvements. Users should remove sensitive personal data before uploading and must verify all facts.
-- **Small Business Marketing:** Owners can upload sales data to generate insights, create 7-day social media plans, and even code simple web pages. Claude helps maximize small budgets by providing actionable, low-cost marketing strategies.
-- **Freelancing:** Beginners can use Claude to build service offerings, draft professional outreach messages, and plan a 30-day business strategy, focusing on selling solutions rather than the AI itself.
-
-### Best Practices for AI Integration
-
-- **Verification:** Claude can make mistakes or sound confident while being incorrect. Always verify facts, links, and code against trusted sources.
-- **Human Oversight:** AI should be treated as a tool for drafting and automation; the final decision, creative voice, and quality control must remain with the human user.
-- **Skill Development:** Success with AI requires learning to give clear instructions, understanding the specific problems being solved, and delegating repetitive tasks to the machine.
-
-### Getting Started
-
-To begin, users can utilize a 7-day plan: set up an account, write one clear prompt, solve a real problem, create something useful, identify a project idea, build that project, and share it for feedback. The goal is to move beyond passive learning and use the tool to create tangible value.
 
 
 -------------------------------------------------
