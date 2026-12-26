@@ -1,0 +1,63 @@
+
+-------------------------------------------------
+Transformers explained in 12 minutes
+https://www.youtube.com/watch?v=Pj70LdIwEpo
+
+Transformers function by predicting the next token in a sequence using self-attention, a parallel processing mechanism that allows models to understand context and relationships between words far more efficiently than older sequential models.
+The Transformer Architecture and Token Prediction
+
+At its core, ChatGPT and similar AI models function by predicting the next token—a short word or segment of a word—in a sequence. The 'T' in ChatGPT stands for 'Transformer,' an architecture introduced in the 2017 Google research paper, Attention Is All You Need. Unlike older Recurrent Neural Networks (RNNs) that processed text sequentially and struggled with long-term memory or slow speeds, Transformers process all tokens in a sequence simultaneously, leveraging the power of modern GPUs.
+How Transformers Understand Meaning
+
+Transformers do not read text directly; they convert tokens into numerical vectors called embeddings. These represent a token’s position in a 512-dimensional 'space of meaning.' To understand context, the model uses three specific mechanisms:
+
+    Positional Encoding: Since the model processes all tokens at once, it adds a signal to each embedding to preserve the original order of the sentence.
+
+    Self-Attention: Every token generates a 'query' (what it needs to know) and a 'key' (what it offers). By comparing queries and keys, tokens assign scores to one another, determining which parts of the sentence are most relevant to clarify meanings (e.g., distinguishing whether 'it' refers to an 'animal' or a 'street').
+
+    Multilayer Perceptrons (MLP): While attention moves information between tokens, the MLP blocks act as the model's memory, adding factual knowledge (like knowing 'Paris' follows 'Eiffel Tower') to the embeddings.
+
+Scaling and Training
+
+Training a Transformer involves billions of iterations where the model predicts the next token and adjusts its internal parameters (the numbers defining the queries, keys, and values) based on errors. The architecture’s parallel nature allows for massive scaling:
+
+    Attention Heads: Transformers use multiple 'heads' in parallel, allowing different parts of the model to specialize in tasks like identifying grammar or linking pronouns to nouns.
+
+    Layer Stacking: By stacking layers (from six in the original paper to 96 in GPT-3), the model refines the position of embeddings in the space of meaning.
+
+    The Context Window: Because attention requires every token to look at every other token, doubling the input text quadruples the computational work. This creates the 'context window' limit found in all current AI models.
+
+The Shift to GPT
+
+OpenAI researchers, including Ilya Sutskever, realized that the Transformer’s parallel design was ideal for generative tasks. By stripping away the encoder portion of the original architecture and focusing solely on the decoder—the half that writes—they created the Generative Pre-trained Transformer (GPT). This approach proved that simply increasing the size of the model and feeding it more data leads to emergent, sophisticated language capabilities.
+-------------------------------------------------
+Anthropic Researcher Explains How LLMs Are Built and Trained
+https://www.youtube.com/watch?v=Sjdvu4nHfDk
+
+Large language models function by adjusting internal numerical parameters to predict the next word, evolving from basic text autocomplete engines into sophisticated reasoning agents through pre-training, instruction fine-tuning, and reinforcement learning.
+Neural Networks: The Foundation of AI
+
+At their core, neural networks are sophisticated mathematical functions that map inputs to outputs by adjusting millions or billions of internal parameters, often called "knobs." These knobs represent weighted importance values for different inputs. The training process involves calculating "loss"—the difference between the model's prediction and the actual value—and using backpropagation (facilitated by software like PyTorch) to systematically adjust these knobs to minimize that error. As more layers and parameters are added, these networks can approximate increasingly complex functions.
+Language Models: Predicting the Next Token
+
+Unlike specific regression models, language models are trained on vast amounts of text data to predict the most likely next word or "token." They are essentially autocomplete engines that ingest the statistical patterns of human language. During training, the model compares its predicted probability distribution for the next word against the actual word that occurred, adjusting its parameters to make correct predictions more likely.
+Pre-training vs. Post-training
+
+    Pre-training: This initial phase involves training a base model on massive, raw datasets (like the internet) to learn language structure and patterns. Base models are not inherently helpful or truthful; they simply autocomplete text based on statistical likelihood.
+
+    Post-training: This phase transforms base models into useful assistants. Through supervised fine-tuning on human-written instruction examples, models learn to adopt an "assistant persona" and recognize when to stop generating text.
+
+Reinforcement Learning and Reasoning
+
+Recent advancements, such as OpenAI's o1 and DeepSeek's R1, incorporate reinforcement learning to enable true "thinking." Instead of relying solely on imitation, these models use techniques like Group Relative Policy Optimization (GRPO) to generate multiple solutions to a problem, score them, and iteratively update their parameters based on trial and error. This allows models to:
+
+    Learn from their own synthetic data rather than just imitating human output.
+
+    Engage in "step-by-step" reasoning, which reduces hallucinations and improves accuracy on complex math and coding tasks.
+
+    Develop new abstractions that potentially allow them to discover knowledge beyond their initial training distribution.
+
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
