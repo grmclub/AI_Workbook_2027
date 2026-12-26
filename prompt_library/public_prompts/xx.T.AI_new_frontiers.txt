@@ -1,0 +1,28 @@
+
+-------------------------------------------------
+who are the big 4 of AI
+
+
+1. The Big 4 of Frontier Models & Research (The Labs)
+If you mean the organizations actually building the leading foundation models and shaping the research frontier, the core four are:
+    • OpenAI (GPT series / ChatGPT) — pioneered the consumer generative AI wave and remains the most widely used general-purpose chatbot. 
+    • Anthropic (Claude / Claude Code) — founded by former OpenAI researchers, widely adopted for enterprise, safety-focused development, and software engineering. 
+    • Google DeepMind (Gemini) — combines deep research (AlphaFold, Gemini) with massive distribution across Search, Android, Workspace, and Google Cloud. 
+    • Meta (Llama / open-weights) — the defining force in open-source/open-weight models for developers who want local control and self-hosted infrastructure (some lists swap Meta for xAI / Grok on the closed-model side, or DeepSeek on the open-weight side).
+
+2. The Big 4 of AI Infrastructure & Enterprise Ecosystem
+If you mean the public tech giants controlling the hardware, cloud compute, and enterprise distribution that everyone else runs on:
+    • NVIDIA — the undisputed GPU/hardware and CUDA software backbone beneath virtually all serious AI training and inference. 
+    • Microsoft — dominant in enterprise productivity and software distribution via Azure, Microsoft 365 Copilot, GitHub Copilot, and Fabric. 
+    • Google (Alphabet) — the only full-stack player owning its own custom AI chips (TPUs), frontier lab (DeepMind), cloud (Vertex AI), and consumer platforms. 
+    • Amazon (AWS) — the largest cloud infrastructure provider powering multi-model enterprise AI deployments (Bedrock) alongside its own foundation models and custom silicon.
+
+3. The Traditional Big 4 Consulting Firms in AI
+If you hear "Big 4 AI" in a corporate or boardroom context, it literally refers to the Deloitte, EY, PwC, and KPMG advisory practices (Deloitte AI, EY.ai, KPMG Lighthouse, and PwC's AI practice), which sell enterprise governance, compliance, and transformation strategy rather than building frontier models. 
+
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
