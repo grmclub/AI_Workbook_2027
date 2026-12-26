@@ -1,0 +1,333 @@
+
+
+-------------------------------------------------
+
+1. TURN YOUR CV INTO A PROFESSIONAL WEBSITE
+Upload your CV and use this prompt:
+Act as a senior web developer, UX designer and personal branding strategist.
+Using my uploaded CV, build a professional, mobile-responsive, single-page portfolio website as a working HTML Artifact.
+My target audience is [employers, universities, research collaborators, clients or funding organisations].
+Include the following sections where applicable:
+• Professional introduction
+• About me
+• Education and qualifications
+• Professional experience
+• Research interests
+• Publications
+• Projects and achievements
+• Awards and certifications
+• Professional skills
+• Contact information
+Identify my strongest professional achievements and prominently display them on the homepage.
+Use a sophisticated editorial design, professional typography, accessible colours, generous spacing, subtle animations and intuitive navigation.
+Include clickable publication links, professional profiles and a functional mobile navigation menu.
+Use only information contained in my CV. Do not invent qualifications, publications, statistics or achievements. Exclude sensitive personal information and referees' contact details.
+Build the actual website and display an interactive preview.
+Check that every navigation link leads to the correct section and that content displays correctly on mobile devices.
+Finally, explain how to export the website and publish it through Netlify.
+
+2. BUILD A PROFESSIONAL BUSINESS WEBSITE
+Act as a senior website developer, conversion optimisation specialist and digital marketing strategist.
+Build a complete, interactive, mobile-responsive business website as an HTML Artifact using the following information.
+Business name: [Insert]
+Industry: [Insert]
+Location: [Insert]
+Target customers: [Insert]
+Products or services: [Insert]
+Brand colours: [Insert]
+WhatsApp number with country code: [Insert]
+Create the following sections:
+• Homepage with a compelling headline
+• Business introduction
+• Products and services
+• Pricing or quotation options
+• Frequently asked questions
+• Contact information
+• WhatsApp enquiry button
+Make the first screen immediately communicate what the business offers, who it serves and how customers can contact it.
+Create an interactive quotation form that allows customers to select services, describe their requirements and choose a preferred date.
+Generate an editable WhatsApp enquiry message containing their selections.
+Ensure customers can review the message before sending it. Provide a copyable alternative if WhatsApp cannot open.
+Do not invent customer testimonials, prices, business statistics or guarantees.
+Test the navigation, service selection, form validation and message generation.
+Identify any features that require external services before the website can go live.
+
+3. BUILD AN ONLINE STORE WITH WHATSAPP ORDERING
+Act as an e-commerce developer and product designer.
+Build a functional online storefront as a self-contained, interactive HTML Artifact.
+Store name: [Insert]
+Product category: [Insert]
+Currency: [Insert]
+WhatsApp number: [Insert]
+Products and prices: [Insert]
+Include:
+• A professional homepage
+• Product catalogue
+• Product image placeholders
+• Product descriptions
+• Search functionality
+• Category and price filters
+• Shopping basket
+• Quantity controls
+• Order summary
+• WhatsApp checkout
+If I have not supplied products, create six clearly labelled demonstration products that I can replace.
+Allow customers to add, remove and update products in their shopping basket.
+Automatically calculate individual item costs and the overall subtotal. Prevent negative quantities and disable checkout when the basket is empty.
+Generate an itemised WhatsApp order containing the selected products, quantities, prices and total amount.
+Make delivery charges configurable. Do not invent delivery fees.
+Do not display successful payment or order confirmation messages because no payment processor or order database has been connected.
+Test the basket using two products priced at 5,000 each and another priced at 2,500. The subtotal must be 12,500.
+Explain what I would need to connect an actual payment gateway and manage customer orders.
+
+4. BUILD A SCHOLARSHIP APPLICATION TRACKER
+Act as a senior software developer specialising in educational technology.
+Create an interactive scholarship application management application as a mobile-responsive Claude Artifact.
+Include editable fields for:
+• Scholarship name
+• Host country
+• University
+• Degree level
+• Field of study
+• Funding coverage
+• Eligibility requirements
+• Application deadline
+• Deadline time zone
+• Official application link
+• Required documents
+• Application status
+• Personal notes
+Allow users to add, edit, search, filter and delete opportunities.
+Create an analytical dashboard displaying:
+• Total scholarships recorded
+• Applications in progress
+• Applications due within seven days
+• Submitted applications
+• Successful applications
+• Overdue applications
+Automatically calculate the remaining days before each deadline.
+Create a document checklist for each scholarship with a visual completion indicator.
+Use the stated deadline time zone. Flag missing deadlines or time zones for verification.
+Never invent scholarship opportunities, eligibility requirements or deadlines.
+Keep information available during the current session. Include a copyable backup and restore feature if permanent storage is unavailable.
+Test with three unfinished applications due yesterday, today and tomorrow. They should display Overdue, Due Today and 1 Day Left respectively.
+Once an application is marked as submitted, remove it from the overdue category.
+
+5. BUILD A PROFESSIONAL CV BUILDER
+Act as an experienced recruitment specialist, career adviser and software engineer.
+Build a fully interactive CV creation application as a self-contained HTML Artifact.
+Create a two-panel interface with editable information on one side and a live A4 CV preview on the other.
+On mobile devices, allow users to switch between editing and preview modes.
+Include three professional templates designed for:
+• Recent graduates
+• Experienced professionals
+• Academic and research applicants
+Provide editable sections for:
+• Personal information
+• Professional summary
+• Education
+• Employment history
+• Technical skills
+• Certifications
+• Research experience
+• Publications
+• Projects
+• Awards
+• Professional memberships
+Allow users to add, remove and rearrange sections.
+Use clean, single-column layouts, standard headings, readable typography and selectable text suitable for applicant tracking systems.
+Automatically hide empty sections.
+Never fabricate qualifications, employment records, achievements or performance figures.
+Add a print-friendly layout that excludes editing controls and allows users to save their CV as a PDF through their browser.
+Test using a two-page CV, a long publication title and an empty skills section.
+Ensure there is no overlapping text, unnecessary blank space or missing content.
+
+6. BUILD A PERSONAL FINANCE AND BUDGETING APP
+Act as a financial software developer and data visualisation specialist.
+Create an interactive personal finance management application as a mobile-friendly HTML Artifact.
+Allow users to select a preferred currency, including NGN, USD, EUR and GBP.
+Include editable sections for:
+• Monthly income
+• Additional income
+• Accommodation
+• Food and groceries
+• Transportation
+• Utilities
+• Education
+• Healthcare
+• Debt repayments
+• Savings targets
+• Custom expenses
+Allow users to add, edit and delete transactions, select transaction dates and filter records by month.
+Create a dashboard displaying:
+• Total income
+• Total expenditure
+• Remaining balance
+• Savings rate
+• Spending by category
+• Progress towards savings targets
+• Categories exceeding their budgets
+Include interactive charts with clearly labelled numerical values.
+Calculate savings rates correctly. Handle zero income, negative balances and invalid entries without producing calculation errors.
+Do not connect to bank accounts or request financial credentials.
+Include a copyable backup and restore function for users without permanent storage.
+Test the application using monthly income of 100,000 and expenditure of 65,000.
+The remaining balance must be 35,000 and the savings rate must be 35%.
+
+7. BUILD A RESEARCH AND LITERATURE REVIEW MANAGEMENT APP
+Upload your research papers and use this prompt:
+Act as an experienced academic researcher, systematic review specialist and educational software developer.
+Using the research papers I have uploaded, build an interactive literature review matrix as a Claude Artifact.
+My research topic is [Insert research topic].
+My research question is [Insert research question].
+First, carefully examine each supplied paper and extract the following information:
+• Authors
+• Publication year
+• Article title
+• Journal
+• DOI
+• Study location
+• Research objectives
+• Theoretical framework
+• Research design
+• Sample size
+• Data collection methods
+• Analytical methods
+• Major findings
+• Study limitations
+• Recommendations
+• Potential research gaps
+Provide page numbers, table numbers or section references for the extracted findings wherever available.
+Clearly distinguish limitations reported by the original authors from potential research gaps inferred during your analysis.
+Use "Not reported" where information is missing and "Full text unavailable" where the evidence cannot be accessed.
+Never invent references, DOIs, findings or methodological details.
+Create an interactive interface allowing me to:
+• Search and filter studies
+• Group studies by research theme
+• Edit extracted information
+• Add new studies manually
+• Compare up to three studies side by side
+• Identify potentially conflicting findings
+• View publication trends
+• Export the literature matrix as CSV or a copyable table
+Flag differences in population, measurement units, research design and outcomes before comparing studies.
+Detect duplicate DOIs and flag them for review without automatically deleting records.
+Include a separate section identifying unanswered research questions that require further investigation.
+Ensure all interpretations remain traceable to the supplied evidence.
+
+8. BUILD A GPA AND CGPA CALCULATOR
+Act as a software developer specialising in university academic management systems.
+Create a fully functional, mobile-responsive GPA and CGPA calculator as an interactive HTML Artifact.
+Support both 4.0 and 5.0 grading systems, with editable grade-point mappings.
+Allow users to enter:
+• Course codes
+• Course titles
+• Credit units
+• Letter grades
+• Grade points
+• Academic sessions
+• Semesters
+• Previous CGPA
+• Previously completed credit units
+Calculate GPA by dividing total weighted grade points by total graded credit units.
+Calculate cumulative GPA using the credit-weighted results of all included semesters.
+Do not simply average semester GPAs.
+Include a target CGPA calculator that determines the average grade points a student must achieve across remaining credits to reach a desired CGPA.
+Display a clear warning when the target is mathematically impossible.
+Prevent double-counting of previously completed courses.
+Allow users to customise institutional grading policies, including how repeated courses are treated.
+Include semester comparisons, progress charts, editable course records and a reset button.
+Retain full calculation precision until displaying the final results.
+Test using a three-credit course worth 5 grade points and a one-credit course worth 3 grade points.
+The resulting GPA must be 4.50.
+Also test zero credit units, incomplete grades and targets exceeding the maximum grading scale.
+
+9. TURN YOUR LECTURE NOTES INTO AN INTERACTIVE QUIZ APP
+Upload your lecture notes, textbooks or learning materials and use this prompt:
+Act as an instructional designer, subject specialist and educational software developer.
+Using only the materials I have uploaded, create an interactive examination preparation application as a Claude Artifact.
+Subject: [Insert]
+Academic level: [Insert]
+Examination type: [Insert]
+Generate up to 30 distinct multiple-choice questions covering the major learning objectives in the supplied materials.
+Include a balanced combination of:
+• Knowledge recall
+• Conceptual understanding
+• Practical application
+• Critical thinking
+• Problem-solving
+Each question must contain four plausible options, one clearly correct answer and a concise explanation supported by the uploaded material.
+Provide a page number or section reference wherever possible.
+If the material cannot support 30 reliable questions, generate fewer and explain why.
+Build two examination modes.
+Practice Mode should provide immediate answers and explanations.
+Exam Mode should include an optional countdown timer and withhold explanations until submission.
+Include:
+• Question navigation
+• Progress indicators
+• Flagging questions for review
+• Automatic scoring
+• Percentage calculation
+• Performance by topic
+• Review of incorrect answers
+• Retry missed questions
+• Restart examination
+Build the generated questions into the application so that another AI request is unnecessary for each attempt.
+Randomise questions and answer options while preserving the correct answer relationships.
+Verify every answer against the source material.
+Test that a correct answer remains correct after shuffling and that unanswered questions receive no marks.
+
+10. BUILD A PROFESSIONAL INVOICE AND QUOTATION GENERATOR
+Act as a senior business software developer and document design specialist.
+Create a professional invoice and quotation generator as a self-contained, interactive HTML Artifact.
+Business name: [Insert]
+Business type: [Insert]
+Currency: [Insert]
+Brand colours: [Insert]
+Include editable fields for:
+• Business information
+• Client information
+• Invoice or quotation number
+• Issue date
+• Payment deadline
+• Product or service description
+• Quantity
+• Unit price
+• Discount
+• Tax rate
+• Deposit received
+• Payment instructions
+• Terms and conditions
+Allow users to add, edit and remove multiple products or services.
+Automatically calculate individual item totals, subtotal, discounts, applicable taxes, total amount, deposits and outstanding balance.
+Apply the discount before calculating tax. Allow the user to enter the applicable tax rate rather than assuming one.
+Include a professional live A4 preview, optional business logo, quotation mode, invoice mode and a print-friendly layout.
+Ensure editing buttons and controls are excluded from the printed document.
+Provide instructions for saving the document as a PDF through the browser.
+Flag invalid dates, negative quantities and deposits exceeding the total amount.
+Test the application using two units priced at 5,000 each, a 10% discount, zero tax and a deposit of 2,000.
+The outstanding balance must be 7,000.
+
+BONUS: WHAT TO DO IF YOUR APP DOES NOT WORK
+Paste this follow-up prompt into the same conversation:
+"Act as a senior software quality assurance engineer.
+Review the existing Artifact and identify why the following feature is failing.
+Feature: [Insert]
+What I entered: [Insert]
+Expected result: [Insert]
+Actual result: [Insert]
+Identify the underlying cause and correct it directly in the existing application.
+Preserve all working features, calculations, design elements and existing data wherever possible.
+Check for broken buttons, incorrect calculations, missing validation, inconsistent behaviour and mobile display problems.
+Repeat the failed test after making the correction.
+Clearly distinguish tests you actually performed from those I still need to perform manually.
+Do not claim that a feature is working unless you have sufficient evidence."
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+
+
