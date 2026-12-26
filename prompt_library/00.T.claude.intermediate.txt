@@ -1,0 +1,74 @@
+
+-------------------------------------------------
+### Managing AI Access with Connectors
+
+A connector provides an AI assistant with the necessary permissions to access and interact with external applications like Gmail, Google Drive, or calendars. By establishing this link, the AI can perform specific actions—known as tools—such as reading messages or drafting replies. Users maintain control through granular permission settings, allowing them to decide whether the AI can execute actions automatically or if human approval is required before sending emails or deleting data.
+
+### The Role of MCP (Model Context Protocol)
+
+MCP is the underlying technical standard that allows different software applications to communicate with AI models seamlessly. Instead of developers building unique, one-off connections for every possible app, MCP provides a universal language, similar to a USB-C port, that ensures compatibility across various platforms like Claude, ChatGPT, and Gemini. While most users will never need to interact with MCP directly, it serves as the foundation for the connectors they use.
+
+### Defining Workflows with Skills
+
+A skill acts as a set of saved instructions that dictates how an AI should complete a specific task, ensuring consistency and accuracy. By creating a skill, users can provide the AI with:
+
+- Specific brand voice or tone requirements.
+- Standard business policies (e.g., return windows, shipping timelines).
+- Reference materials, such as price lists or size charts.
+- Instructions to avoid certain promises, such as discounts or free shipping.
+
+### Packaging Productivity with Plugins
+
+A plugin is a bundle that packages multiple connectors and skills into a single, installable unit. This allows users to quickly set up complex workflows without building them piece by piece. Key takeaways for using plugins include:
+
+- **Efficiency:** Use ready-made plugins (e.g., "Small Business" kits) to save time on setup.
+- **Security:** Only install plugins from trusted sources, as they may contain code or instructions that interact with your data.
+- **Customization:** You can modify existing plugins or create your own by saving successful chat interactions as new skills.
+
+### AI Agent Workflow
+
+By combining these elements, a user creates an "AI agent" capable of performing entire jobs autonomously. For a business owner like Nadia, this means the AI reads incoming emails via a **connector**, applies the business rules defined in a **skill**, and prepares a full set of drafts in minutes. The user then simply reviews the output and sends the final responses, reducing a two-hour daily task to approximately 15 minutes.
+
+-------------------------------------------------
+Maximize Claude's performance by shifting from iterative prompting to comprehensive briefing, utilizing advanced features like projects and side chats, and maintaining a clean, optimized digital workspace.
+Strategic Mindset Shifts
+
+    Embrace Ambition: Modern models like Opus 5.5 are designed for long, end-to-end tasks. Stop breaking jobs into small segments; instead, give Claude complex, full projects and add the instruction "be ambitious" to improve output quality.
+
+    Brief, Don't Prompt: Treat Claude like a team member. Structure your requests by defining the job, the "why" (intent), roles and guardrails, and clear exit criteria ("what done looks like").
+
+    Pre-plan Tasks: If a project is unclear, use the "interview me" technique to have Claude ask clarifying questions before beginning, ensuring the final brief is aligned with your goals.
+
+Workflow Optimization
+
+    Visual Outputs: Use Claude’s built-in artifacts (dashboards, slides, docs, motion) to turn text-heavy reports into visual assets, which are easier to review and collaborate on.
+
+    Demand Variations: Request multiple options (e.g., 10 angles, 5 outlines) at every stage of a project to choose the best path forward rather than correcting a single, potentially misaligned draft.
+
+    Efficient Error Correction: Use the /rewind feature (or double-press escape) to revert to an earlier state in the chat when Claude goes off track, rather than trying to correct errors within an increasingly long and bloated chat history.
+
+Skill Building and Maintenance
+
+    Build Skills from Reality: Do not build skills from scratch. Reverse engineer them from past high-quality work, document processes while working with Claude, or use the "record a skill" feature to capture your screen and voice while performing tasks in other apps.
+
+    Keep Setups Lean: Use a /detox skill to audit your interface, memory files, and scheduled tasks. A bloated setup wastes tokens and slows down performance.
+
+Context and Memory Management
+
+    Combat Context Rot: Claude's performance degrades as chats grow. Use /auto-compact to summarize older parts of the conversation once you hit 300,000–400,000 tokens to keep the model sharp.
+
+    Manage Cache Costs: Chats go "cold" (losing cached savings) after 1 hour on subscriptions. Use mods like "cache clock" to track status and "handoff" to move long conversations into fresh chats to maintain efficiency.
+
+    Leverage Sub-agents and Projects: For massive tasks, use the "Projects" feature to act as a coordinator for multiple sub-agent threads. This keeps the main context window clean and allows for parallel processing.
+
+    Utilize Side Chats: Use side chats for interruptions, clarifications, or unrelated questions to avoid cluttering the main project's context window.
+
+    Establish a Second Brain: Maintain a folder of text files containing your business strategy, history, and internal data. Providing this context allows Claude to produce outputs that are consistently aligned with your specific business needs.
+
+
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
