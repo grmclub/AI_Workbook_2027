@@ -1,0 +1,39 @@
+
+-------------------------------------------------
+Anthropic's Engineers Stopped Building AI Agents (Here's What They Build Instead)
+
+Rather than building numerous specialized agents, focus on refining a small set of core agents by equipping them with modular 'skills' that act like apps, allowing for better management and more efficient performance.
+The Shift from Multiple Agents to Skill-Based Architecture
+
+Anthropic’s engineers suggest that creating a separate agent for every task is inefficient. Instead, think of the AI model as the computer chip, the agent as the operating system, and 'skills' as the applications you install. By maintaining a small core team of agents and loading them with high-quality skills, you avoid the complexity of managing a large, disjointed fleet of digital employees. Skills are essentially folders containing a skill.md file that defines the agent's behavior, allowing the model to decide when to utilize specific tools or instructions.
+Levels of Skill Development
+
+    Level 1: Automated Creation: Use Claude’s built-in 'Skill Creator' to generate skills that adhere to best practices, ensuring your skills are structured and effective from the start.
+
+    Level 2: Skillification: Perform a task manually while instructing Claude to observe your corrections. At the end, ask it to convert that session into a reusable skill for future automation.
+
+    Level 3: Visual Training: Use screen recording in the Claude desktop app. By talking through your process while recording, you provide the agent with visual context for tasks that are difficult to explain in text, such as navigating legacy websites.
+
+    Level 4: Specialized Skill Types: Move beyond simple SOPs by using:
+
+        Database Skills: Shortcuts containing links to customer data or purchasing history.
+
+        Artifact Skills: Centralized repositories for design systems, brand colors, and templates.
+
+        Definition Skills: Short snippets that define specific terminology or custom logic.
+
+    Level 5: Leveraging Community Resources: Utilize open-standard marketplaces like those from Anthropic, Vercel (skills.sh), or other platforms. Always verify these skills with your agent for safety before implementation.
+
+    Level 6: Testing Without Constraints: Occasionally run tasks without specific skills. As AI models become more capable, overly rigid instructions can 'hobble' the model, preventing it from utilizing its full potential or offering creative solutions you hadn't considered.
+
+Key Takeaways
+
+    Open Standards: Skills created for Claude are often compatible with other platforms like ChatGPT, Cursor, and GitHub Copilot, making your investment in skill-building highly portable.
+
+    Avoid Over-Engineering: Periodically audit your skills to ensure they aren't outdated. Advanced models often perform better when not constrained by legacy instructions that were written for less intelligent versions of the software.
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
