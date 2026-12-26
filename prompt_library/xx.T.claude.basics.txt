@@ -1,0 +1,226 @@
+
+
+
+-------------------------------------------------
+The Ultimate Beginner’s Guide to Claude AI 
+https://www.youtube.com/watch?v=9oJySubZRSA
+
+The Ultimate Beginner's Guide to Claude Code 
+https://www.youtube.com/watch?v=zCGvb5j_M1c
+
+### Getting Started and Level One: Conversational Prompting
+
+Claude is an AI assistant by Anthropic, noted for human-like writing and document analysis. To get started, sign up at claude.ai. The platform is free to start with optional Pro plans ($20/month) for higher usage limits and advanced features. The fundamental skill is the three-part prompt: context (who you are), task (what you want), and format (tone, length, structure). Treat initial answers as drafts and use 'reply and refine' to iterate. Users can toggle between models (Sonnet, Haiku, Opus, and Fable) and adjust 'effort' settings to balance speed, cost, and complexity.
+
+### Level Two: Files, Images, and Research
+
+Claude can process uploaded PDFs, spreadsheets, and images to summarize data or provide feedback. For live information, enable 'web search' to pull current data with citations. The 'research' feature (Pro plan) allows Claude to perform deep, multi-source analysis and generate comprehensive reports. Organize related tasks into separate chats to maintain focus and manage usage limits.
+
+### Level Three: Creating Artifacts
+
+Claude can generate downloadable files like Excel spreadsheets and Word documents. It also features 'Artifacts'—a dedicated window that builds interactive content, such as landing pages or mini-apps, in real time. You can continue to refine these builds through follow-up prompts.
+
+### Level Four: Projects and Memory
+
+Projects act as workspaces where you can store shared knowledge (files) and instructions, ensuring consistency across multiple chats. 'Memory' allows Claude to retain details about you across sessions, which can be imported from other AI providers. The mobile app syncs with your desktop, allowing for 'capture and continue' workflows, such as photographing receipts on the go.
+
+### Level Five: Connectors and Skills
+
+Connectors allow Claude to interact directly with your external tools (e.g., Google Calendar, Omnisend). You can authorize Claude to read or write data within these apps. 'Skills' are essentially recipe cards; by installing them, you teach Claude specific methods for tasks like theme-based design or complex document formatting, which it then applies automatically.
+
+### Level Six: Autonomous Work and Claude Code
+
+'Co-work' allows Claude to perform multi-step tasks on your local machine, such as organizing folders or renaming files, with options for manual or automatic approval. 'Scheduled tasks' enable Claude to run recurring workflows (e.g., weekly reports) even when you are offline. Finally, 'Claude Code' allows the AI to write and execute actual code to build custom local tools or websites. By pointing Claude Code at a workspace, it can generate software that you can trigger with a single click, effectively transitioning from an AI assistant to a machine builder.
+-------------------------------------------------
+### Getting Started with Claude Code
+
+To begin using Claude Code, you must first download the Claude desktop application. Access to this feature requires a Pro or Max subscription plan. Once installed, the tool functions by interacting directly with files on your local machine to perform edits, read data, and generate new content.
+
+### Setup and Configuration
+
+Follow these steps to prepare your environment:
+
+- Create a local folder (e.g., "My Business") and populate it with your essential business documents, such as service menus, pricing sheets, marketing materials, and previous proposals.
+- Navigate to the Claude Code tab in the application and select the "local" option in the prompt box to link your folder.
+- Choose your model: use Sonnet for routine tasks and Opus for complex, high-level thinking requirements.
+- Select your editing mode: "Manual" mode is recommended for beginners as it requires your explicit approval for every task, allowing you to observe and learn the AI's workflow.
+
+### Executing Tasks
+
+Once configured, you can instruct Claude Code to synthesize your information. For instance, you can prompt the AI to analyze your existing pricing and marketing materials to generate a new, tailored client proposal. Claude will display its thought process and draft, which you can then approve and save directly into your local folder for immediate use.
+-------------------------------------------------
+--what are the best online resources to learn claude skills quickly
+
+The fastest way to learn Claude—including its core workflows, Skills, Projects, and Claude Code—is to skip generic AI overviews and go straight to Anthropic’s official short-form modules and hands-on developer courses. 
+
+1. Official & Fastest Starting Points (Free)
+    • Claude Academy (academy.claude.com): Anthropic’s official free learning hub. Rather than wading through long lectures, run through the concise core sequence: 
+        ◦ Getting started with Claude (5 mins): Covers the interface, artifacts, connectors, and where skills live.
+        ◦ Intro to Projects (7 mins): Shows how to lock in reusable context and files so you stop re-explaining background across chats.
+        ◦ Teach Claude your way of working using skills (10 mins): The direct, official walkthrough on packaging repeatable instructions into reusable Claude Skills.
+        ◦ Claude 101 (~2.5 hours): A 13-lesson overview covering the desktop app, Projects, Artifacts, Skills, and Research mode, with a quiz and completion badge.
+    • Anthropic’s Prompt Engineering Best Practices Guide: A 5-minute read on the Claude blog that covers the core habits—explicitness, formatting, examples, and giving Claude permission to flag uncertainty—before diving into more technical patterns like prompt chaining. 
+
+2. For Technical Users & Developers (Claude Code, Skills & MCP)
+If you want to build custom workflows, agent skills, and command-line automations quickly:
+    • DataCamp (Free Anthropic Track): Hosts Anthropic’s adapted developer courses for free, including Claude Code 101 (~3 hours), Claude Code in Action (hooks, scheduled routines, GitHub hand-offs), Introduction to Agent Skills, and Introduction to Subagents. 
+    • DeepLearning.AI: Offers Claude Code: A Highly Agentic Coding Assistant (built with Anthropic). The 10 video lessons are free and apply Claude Code directly to three real projects (a RAG codebase, converting a Jupyter notebook into a dashboard, and building a web app from a Figma mockup). 
+    • Claude AI Directory (claudeai.directory/guides): Features concise, free step-by-step guides like Build Your First MCP Server in 30 Minutes and How Anthropic Teams Use Claude Code. 
+
+3. The Quickest Way to Make It Stick
+Instead of binging multiple courses, pair one short module directly with a live workflow: 
+    1. Use Claude as its own tutor: Open Claude alongside a real task and ask it to guide you through structuring a Project or turning a recurring task into a reusable Skill. 
+    2. Start with the Desktop App's "Record a skill" feature: If you use the desktop app, you can perform a workflow once while Claude watches your screen so it saves the steps automatically as a Skill. 
+	
+--Draft a focused 1-week daily sprint plan to master Claude Skills, Projects, and Claude Code using these free resources.	
+Here is a focused 7-day sprint designed to take you from core concepts to building reusable Skills, configuring Projects, and running autonomous workflows in Claude Code. Each day requires roughly 60–90 minutes of focused work and pairs one free official resource with a concrete, hands-on output.
+Day 1: Core Mental Models & Projects (Foundation)
+    • Resource: Claude 101 on Claude Academy (academy.claude.com, 2.5 hrs total—focus on the interface, Artifacts, and Projects sections today) or DataCamp’s free Claude 101 track. 
+    • Focus: Understand how Claude structures context—specifically when to use a standard chat versus a Project with persistent instructions and reference files.
+    • Daily Output: Create one real Project for an active initiative (e.g., product specs, technical documentation, or code refactoring notes). Add a concise custom instruction block defining tone, constraints, and preferred output structure, plus 2–3 reference files.
+Day 2: Your First Reusable Claude Skills
+    • Resource: Introduction to Agent Skills on DataCamp (free Anthropic course, ~2.5 hrs) and the official Extend Claude with skills documentation ([code.claude.com/docs/en/skills](https://code.claude.com/docs/en/skills)).
+    • Focus: Learn how Skills work as reusable Markdown instructions that Claude applies automatically when relevant (or via slash commands like /skill-name). 
+    • Daily Output: Write and test one custom Skill in Markdown for a repetitive task you actually run (e.g., log analysis formatting, code review checklist, or structured brief generation). Verify that Claude triggers it cleanly without manual re-prompting.
+Day 3: Claude Code Setup & CLAUDE.md
+    • Resource: Claude Code 101 on Claude Academy (1.5 hrs, 12 lessons) or DataCamp’s free Claude Code 101 (3 hrs). 
+    • Focus: Install Claude Code in your terminal or IDE, learn approval/plan modes, and structure a CLAUDE.md file to give Claude persistent codebase context. 
+    • Daily Output: Initialize Claude Code inside a local repository, create a lean CLAUDE.md covering build/test commands and coding conventions, and run /doctor to verify your setup.
+Day 4: Agentic Coding & Multi-File Refactoring
+    • Resource: Claude Code: A Highly Agentic Coding Assistant on DeepLearning.AI (free 2-hr video course, Lessons 1–6). 
+    • Focus: Watch how Anthropic engineers steer Claude Code to explore unfamiliar codebases, add features, run tests, debug errors, and refactor across multiple files simultaneously. 
+    • Daily Output: Give Claude Code a scoped engineering task in a local repo—such as adding unit tests, refactoring a utility module, or parsing sample data—and practice using Plan Mode before letting it execute edits.
+Day 5: Automation, Hooks & Scheduled Routines
+    • Resource: Claude Code in Action on Claude Academy (1 hr, 9 lessons) / DataCamp (free, 3 hrs) + DeepLearning.AI Lesson 7 (GitHub Integration & Hooks). 
+    • Focus: Move from interactive prompting to rule enforcement with hooks, GitHub hand-offs, and scheduled/automated routines.
+    • Daily Output: Configure one practical hook (e.g., running a linter, type-check, or test command automatically before commits or after edits) and practice invoking bundled skills like /code-review or /debug.
+Day 6: Extending with Subagents & MCP
+    • Resource: Introduction to Subagents (free on Claude Academy/DataCamp, ~45 min–2 hrs) and Introduction to Model Context Protocol on Claude Academy (1 hr). 
+    • Focus: Learn how to delegate specialized tasks to subagents to keep your main context window clean, and how MCP connects Claude to external tools and local data sources.
+    • Daily Output: Create a focused subagent or research Skill that runs in isolation, and map out one MCP server integration that would remove manual copy-pasting from your daily workflow. 
+Day 7: Capstone Workflow & Skill Evaluation
+    • Resource: Official docs section Evaluate and iterate on a skill ([code.claude.com/docs/en/skills](https://code.claude.com/docs/en/skills)) and DeepLearning.AI Lessons 8–9 (notebook-to-dashboard / app builds).
+    • Focus: Combine Projects, Skills, and Claude Code into one cohesive end-to-end pipeline, and tighten any Skill that triggers too often or misses edge cases. 
+    • Daily Output: Ship one repeatable end-to-end workflow from prompt to verified output, prune unused instructions, and document your setup so you can reuse it immediately.
+
+-------------------------------------------------
+--list top 5 youtube videos to learn claude
+
+==============
+1. Learn 95% of Claude Code in 30 Minutes (Updated for Opus 5.6) — Peter Yang (@PeterYangYT) 
+   https://www.youtube.com/watch?v=qH1I5qr3PD4
+   
+2. The Ultimate Beginner's Guide to Claude Code — AI Foundations (@ai-foundations)
+   https://www.youtube.com/watch?v=zCGvb5j_M1c
+   
+3. Full Claude Tutorial: Beginner to Advanced in 19 Minutes — Futurepedia (@futurepedia_io)   
+	https://www.youtube.com/watch?v=WSPChlfxJyA
+  
+4. FULL Claude Tutorial For Beginners in 2026! (FULL COURSE) — Productive Dude (@ProductiveDude)
+   https://www.youtube.com/watch?v=Xg55nTrbYYY
+   
+5. How to Actually Code with AI (ft. Matt Pocock) — NetworkChuck & Matt Pocock (referenced in recent 2026 roundups) 
+   https://www.youtube.com/watch?v=MEXmiiDye18	   
+==============
+
+Five high-signal YouTube videos stand out for learning Claude—ranging from compressed overviews to hands-on Claude Code and multi-agent workflows:
+    1. Learn 95% of Claude Code in 30 Minutes (Updated for Opus 5.6) — Peter Yang (@PeterYangYT) 
+        ◦ Best for: Recent, practical agentic coding habits without fluff.
+        ◦ Why it’s worth it: Walks through project setup for agent teams, upfront design/research, example-driven loops, and end-to-end verification. 
+
+    2. The Ultimate Beginner's Guide to Claude Code — AI Foundations (@ai-foundations)
+        ◦ Best for: Getting comfortable with files, sessions, and context files quickly.
+        ◦ Why it’s worth it: Breaks setup down into clear chapters (plans/environment, file operations, multi-session work, and context files).
+
+    3. Full Claude Tutorial: Beginner to Advanced in 19 Minutes — Futurepedia (@futurepedia_io) 
+        ◦ Best for: A fast mental map before picking a deeper track.
+        ◦ Why it’s worth it: High-view, time-boxed walkthrough covering core Claude capabilities before you specialize.
+ 
+	4. FULL Claude Tutorial For Beginners in 2026! (FULL COURSE) — Productive Dude (@ProductiveDude)
+        ◦ Best for: Reference chapters on Projects, instructions, and day-to-day workflows. 
+        ◦ Why it’s worth it: Works well as a chapter-indexed companion rather than a cover-to-cover watch.
+
+    5. How to Actually Code with AI (ft. Matt Pocock) — NetworkChuck & Matt Pocock (referenced in recent 2026 roundups) 
+        ◦ Best for: Engineering judgment, prompting discipline, and avoiding common AI-coding traps.
+        ◦ Why it’s worth it: Useful counterweight to feature tours when you care about maintainable code and verification.
+
+Quick Watch Order
+    • Start with #3 (or #4 for Projects/instructions) if you want the interface baseline.
+    • Move straight to #2 and #1 for context files, loops, and Claude Code execution.
+
+-------------------------------------------------
+--list the claude models and compare features with relative merits and demerits
+
+===================================================================================================================================================	
+Model             |API ID           |API Price     |Relative Latency|Default |Knowledge |Primary Role
+                   |                |(Input/Output per 1M tokens)   |Effort  |Cutoff    |
+===================================================================================================================================================							
+Claude Fable 5.2  |claude-fable-5-2 |$8.00 / $40.00|Moderate/ Slower|high  |06/01/26 |Frontier reasoning & hours-long autonomous work
+Claude Opus 5.6   |claude-opus-5-6  |$4.00 / $20.00|Moderate        |medium|10/01/26 |Default workhorse for complex coding, architecture & agents
+Claude Sonnet 5.6 |claude-sonnet-5-6|$2.00 / $10.00|Fast            |medium|10/01/26 |Everyday production balance of speed, coding & cost
+Claude Haiku 5.5  |claude-haiku-5-5 |$0.10 / $0.50 |Fastest         |medium|06/01/26 |Real-time apps, high-volume pipelines & subagents
+                                     (prompts $\le$100K)
+===================================================================================================================================================							
+
+Practical Selection Rule of Thumb
+    1. Default for coding & complex work: Start with Opus 5.6 (medium effort). 
+    2. Default for production apps & daily iteration: Use Sonnet 5.6—escalate to Opus 5.6 only when a task requires deep architectural planning or multi-hour autonomy.
+    3. Subagents, routing & bulk pipelines: Use Haiku 5.5 (keep prompts under 100K tokens to preserve the $0.10/$0.50 rate). 
+    4. Hardest edge cases: Escalate to Fable 5.2 only after Opus 5.6 at high/max effort falls short.
+				 
+-------------------------------------------------
+--claude command line basic commands
+
+1. Terminal Commands (Launching & Automation)
+Run these directly from your shell inside a project directory.
+
+=================================================================================================================
+Command	                              | What It Does
+=================================================================================================================
+claude	                              | Start an interactive session in the current directory.
+claude "fix the build error"	      | Start an interactive session pre-loaded with an initial prompt.
+claude -p "summarize git log"	      | Headless/Print mode: Run a one-shot prompt, print the result, and exit (great for pipes & scripts).
+cat app.log | claude -p "list errors" | Pipe stdout directly into Claude Code for quick log analysis or filtering.
+claude -c	                          | Continue your most recent conversation in the current directory.
+claude -r	                          | Resume a previous session via an interactive picker (or pass a session ID).
+claude --model sonnet	              | Start with a specific model alias (opus, sonnet, haiku, fable).
+claude --effort low	                  | Set the adaptive thinking effort level (low, medium, high, xhigh, max) at launch.
+claude --permission-mode plan	      | Start in read-only Plan Mode so Claude outlines changes before editing files.
+claude update	                      | Update Claude Code to the latest version.
+claude doctor	                      | Diagnose installation, authentication, and environment issues.
+
+2. Essential In-Session Slash Commands
+Type / inside an active Claude Code session to manage context, costs, and configuration.
+Context & Session Control
+    • /init — Scans your repo and generates a starter CLAUDE.md file with build/test commands and conventions.
+    • /clear — Wipes the current conversation history to start a fresh task without restarting the CLI.
+    • /compact [focus] — Summarizes older turns to free up context window space (optionally specify what to preserve, e.g., /compact keep the API schema).
+    • /context — Visualizes what is currently consuming your context window.
+    • /rewind — Roll back both the conversation and file edits to an earlier checkpoint.
+    • /resume — Switch to a different saved session.
+Models, Cost & Configuration
+    • /model — Switch the active model mid-session.
+    • /effort — Adjust adaptive thinking effort interactively.
+    • /cost — Check token usage and estimated cost for the current session.
+    • /status — Show active version, model, account, and connectivity.
+    • /permissions — View or modify allowed/denied shell commands and tool permissions.
+    • /mcp — Inspect and manage connected MCP servers.
+    • /exit (or Ctrl + D) — Quit the session.
+
+3. Keyboard Shortcuts & Quick Prefixes
+    • ! (at start of prompt) — Run a bash command directly (e.g., !git status or !pytest) and inject its output into context.
+    • @ — Reference a specific file or directory with autocomplete (e.g., @src/main.cpp).
+    • Shift + Tab — Cycle permission modes (Normal → Auto-accept edits → Plan Mode).
+    • Esc — Interrupt Claude mid-generation.
+    • Esc twice — Open the /rewind menu to jump back to an earlier prompt/state.
+    • Ctrl + R — Reverse-search your prompt history.
+
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
