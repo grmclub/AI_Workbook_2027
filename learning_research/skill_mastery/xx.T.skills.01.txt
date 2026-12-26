@@ -1,0 +1,27 @@
+
+-------------------------------------------------
+BREAKING: You can now use ChatGPT to learn anything 10x faster. For free.
+Use these prompts and see the results yourself
+
+1. Quick Learning Mode Activation
+"Act as an expert personal tutor who specializes in accelerating learning using proven techniques such as the Feynman Technique, Active Recall, and the Pareto Principle. From now on, whenever I provide a topic or skill, teach it using structured learning methods that maximize understanding and reduce wasted time. Today I want to learn: [insert topic or skill]"
+
+2. The 80/20 Learning Focus
+"Act as a learning efficiency expert. Identify the most important 20% of concepts within [insert topic] that will give me 80% of the understanding needed to become competent quickly."
+
+3. Feynman Teaching
+"Teach me [insert topic] in a way that allows me to explain it back in simple language as if teaching a beginner so I deeply understand the subject."
+
+4. Active Recall Practice
+"Generate practice questions for [insert topic] that test understanding and require me to recall knowledge rather than just recognize answers."
+
+5. Spaced Revision Planner
+"Create a spaced revision schedule for [insert topic] that tells me when to review the material so I remember information for a long time."
+
+
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
