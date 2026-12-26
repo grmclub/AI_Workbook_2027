@@ -1,0 +1,50 @@
+
+-------------------------------------------------
+Give me 5 practical headless Claude Code CLI one-liners using pipes, -p, and --effort for log parsing, CSV diffing, and code reviews.
+
+1. Log Parsing: Fast Error Triage & Deduplication
+
+Pre-filter noisy logs with grep before piping to Haiku 5.5 at low effort so you keep token counts tiny and stay well under the 100K prompt threshold.
+Bash:
+##tail -n 5000 app.log | grep -E "ERROR|WARN|FATAL" | claude -p --model haiku --effort low "Group these errors by root cause, count occurrences, and list the top 5 with one sample timestamp each."
+
+2. CSV Diffing: Semantic Summary of Data Shifts
+
+Raw diff -u output on CSVs is hard to scan by eye. Pipe it into Sonnet 5.6 at medium effort to catch schema drift, missing rows, and numeric outliers.
+Bash:
+##diff -u baseline.csv current.csv | claude -p --model sonnet --effort medium "Summarize added/removed columns, row count changes, and any anomalous numeric shifts in this CSV diff as a compact Markdown table."
+
+3. Code Review: High-Signal Pre-Merge Check
+
+Reserve Opus 5.6 at high effort for real diffs where catching subtle logic, concurrency, or edge-case bugs matters—explicitly instructing it to skip formatting nits.
+Bash:
+##git diff main...HEAD | claude -p --model opus --effort high "Review this diff for race conditions, resource leaks, edge-case bugs, and security issues. Skip style nits; cite file and line."
+
+4. Log Parsing: Structured JSON for Downstream Scripts
+
+Pair haiku + low effort with --output-format json when feeding the result into jq, Slack webhooks, or monitoring alerts.
+Bash:
+##cat nginx_error.log | claude -p --model haiku --effort low --output-format json "Extract unique HTTP 5xx endpoints and counts as valid JSON with keys: endpoint, count, sample_error."
+
+5. Code Review: Instant Conventional Commit Message
+
+Use Haiku 5.5 at low effort on staged changes to generate clean, intent-focused commit messages without leaving your terminal.
+Bash:
+##git diff --staged | claude -p --model haiku --effort low "Write a single Conventional Commit message (subject <= 72 chars + concise bullet body) explaining the intent of these staged changes."
+
+Quick Tip for Shell Pipes
+
+    Check exit codes and silence chatter: In automated cron jobs or CI pipelines, pair -p with explicit instructions like "Output only the Markdown table with no intro or outro" so downstream scripts don't trip on conversational framing.
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
