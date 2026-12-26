@@ -1,0 +1,134 @@
+
+-------------------------------------------------
+Here are three ready-to-drop Markdown files for .claude/commands/, parameterized with $ARGUMENTS and scoped so they work both interactively in Claude Code and in headless pipelines.Directory Layout.claude/
+└── commands/
+    ├── premortem.md
+    ├── leverage-audit.md
+    └── first-principles.md
+1. .claude/commands/premortem.mdMarkdown---
+description: Run a 6-month pre-mortem risk analysis on a project, launch, or architecture plan
+---
+
+Imagine it is 6 months from now and the following initiative has completely failed:
+
+$ARGUMENTS
+
+Analyze this strictly as a failure post-mortem:
+1. Identify the 5 most plausible root causes of failure (technical, operational, market, or execution).
+2. Rank them by likelihood x impact, with a 1-sentence rationale for each.
+3. For each root cause, provide:
+   - One low-cost safeguard or design constraint to put in place now
+   - One early-warning metric or tripwire (with a concrete threshold)
+4. Highlight any repo files, configs, or assumptions in the workspace that contradict these safeguards.
+
+Do not modify any repository files.
+Usage:Plaintext/premortem Q1 CLI data-product launch and self-serve billing flow
+2. .claude/commands/leverage-audit.mdMarkdown---
+description: Categorize tasks and commitments by leverage, prune busy work, and set 3-day priorities
+---
+
+Audit the following task list, backlog, or schedule commitments:
+
+$ARGUMENTS
+
+If no arguments were provided, check for local TODO/task notes or recent git activity before asking.
+
+1. Classify every item into exactly one bucket:
+   - **High-Leverage** (moves revenue, reliability, or core IP)
+   - **Delegate / Automate** (repeatable script, template, or handoff)
+   - **Batch** (group into a single fixed timeblock)
+   - **Eliminate** (drop or defer indefinitely)
+2. Call out any "busy work" disguised as progress (e.g., premature optimization, low-ROI polish).
+3. Propose:
+   - One primary daily priority for each of the next 3 days
+   - One concrete automation or checklist to eliminate recurring friction
+
+Do not modify any repository files.
+Usage:Plaintext/leverage-audit ship v1 parser, write docs, tweak CSS, audit latency, answer 12 emails
+3. .claude/commands/first-principles.mdMarkdown---
+description: Decompose a system, topic, or technical problem from first principles
+---
+
+Decompose the following subject from first principles:
+
+$ARGUMENTS
+
+Structure the response into:
+1. **Core Constraints & Mechanics:** The 3 to 5 fundamental invariants or physics/economics that govern outcomes.
+2. **Feedback Loops & Coupling:** Reinforcing loops, balancing loops, and hidden bottlenecks.
+3. **Expert vs. Beginner Blind Spots:** Common misconceptions or cargo-cult patterns to avoid.
+4. **Minimal Verification Test:** The smallest experiment or benchmark that disproves the current model.
+
+Ground references in actual files or code in this repository when relevant. Do not modify any files.
+Usage:Plaintext/first-principles parallel SSH execution pool without external dependencies
+Quick Install SnippetIf you want to scaffold all three files in one shot from the repo root:Bashmkdir -p .claude/commands
+
+cat <<'EOF' > .claude/commands/premortem.md
+---
+description: Run a 6-month pre-mortem risk analysis on a project, launch, or architecture plan
+---
+
+Imagine it is 6 months from now and the following initiative has completely failed:
+
+$ARGUMENTS
+
+Analyze this strictly as a failure post-mortem:
+1. Identify the 5 most plausible root causes of failure (technical, operational, market, or execution).
+2. Rank them by likelihood x impact, with a 1-sentence rationale for each.
+3. For each root cause, provide:
+   - One low-cost safeguard or design constraint to put in place now
+   - One early-warning metric or tripwire (with a concrete threshold)
+4. Highlight any repo files, configs, or assumptions in the workspace that contradict these safeguards.
+
+Do not modify any repository files.
+EOF
+
+cat <<'EOF' > .claude/commands/leverage-audit.md
+---
+description: Categorize tasks and commitments by leverage, prune busy work, and set 3-day priorities
+---
+
+Audit the following task list, backlog, or schedule commitments:
+
+$ARGUMENTS
+
+If no arguments were provided, check for local TODO/task notes or recent git activity before asking.
+
+1. Classify every item into exactly one bucket:
+   - **High-Leverage** (moves revenue, reliability, or core IP)
+   - **Delegate / Automate** (repeatable script, template, or handoff)
+   - **Batch** (group into a single fixed timeblock)
+   - **Eliminate** (drop or defer indefinitely)
+2. Call out any "busy work" disguised as progress (e.g., premature optimization, low-ROI polish).
+3. Propose:
+   - One primary daily priority for each of the next 3 days
+   - One concrete automation or checklist to eliminate recurring friction
+
+Do not modify any repository files.
+EOF
+
+cat <<'EOF' > .claude/commands/first-principles.md
+---
+description: Decompose a system, topic, or technical problem from first principles
+---
+
+Decompose the following subject from first principles:
+
+$ARGUMENTS
+
+Structure the response into:
+1. **Core Constraints & Mechanics:** The 3 to 5 fundamental invariants or physics/economics that govern outcomes.
+2. **Feedback Loops & Coupling:** Reinforcing loops, balancing loops, and hidden bottlenecks.
+3. **Expert vs. Beginner Blind Spots:** Common misconceptions or cargo-cult patterns to avoid.
+4. **Minimal Verification Test:** The smallest experiment or benchmark that disproves the current model.
+
+Ground references in actual files or code in this repository when relevant. Do not modify any files.
+EOF
+
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------

@@ -1,0 +1,81 @@
+
+-------------------------------------------------
+list all 1,200+ free prompts from ai-in-public.guide
+
+What is confirmed from the library's description is that it organizes those 1,200+ prompts into six core categories: 
+    • Research
+    • Writing
+    • Business
+    • Growth
+    • Productivity
+    • AI Tools
+
+Create a curated starter pack of 3 high-leverage prompts for each category: Research, Writing, Business, Growth, Productivity, and AI Tools.
+
+Here is a curated starter pack of 18 high-leverage prompts—3 for each of the 6 categories—designed to be reusable, parameterized with [brackets], and easy to drop into a chat, a Claude Code slash command, or a shell alias.
+
+1. Research
+Best for cutting through noise, validating assumptions, and synthesizing complex topics quickly.
+    First-Principles Breakdown
+        Decompose [topic/system] from first principles. Identify the 3–5 fundamental constraints or mechanics that actually drive outcomes, map the key feedback loops, and call out the most common misconception experts catch that beginners miss.
+    Steel-Man & Blind-Spot Audit
+        Here is my current hypothesis or plan: [insert thesis]. First, steel-man the strongest possible case against it using concrete failure modes and second-order effects. Then list the 3 pieces of evidence that would change your mind.
+    Rapid Literature / Source Synthesis
+        Synthesize the following [notes/articles/data] into: (1) points of strong consensus, (2) direct contradictions or unresolved debates, (3) actionable takeaways, and (4) critical gaps where data is missing.
+
+2. Writing
+Focused on clarity, structural rigor, and stripping out fluff.
+    Ruthless Clarity Edit
+        Edit the draft below for maximum clarity and conciseness. Cut filler words, eliminate passive voice, tighten long sentences, and preserve my original voice and technical accuracy. Return the revised draft followed by a brief bulleted list of what you cut and why.
+        [paste draft]
+    Executive Memo / BLUF Formatter
+        Rewrite this rough brain dump into a crisp BLUF (Bottom Line Up Front) memo under 250 words. Structure: Decision/Ask, Why Now (2–3 bullets), Risks & Mitigations, and Next Step with Owner/Timeline.
+        [paste notes]
+    Structured Argument Outline
+        Turn [topic/angle] into a logical outline for [format: essay/post/talk]. Include a hook that creates tension, 3–4 core claims backed by the strongest proof points, one counterargument to preempt, and a memorable closing takeaway.
+
+3. Business
+Built for leverage, unit economics, risk analysis, and clear decision-making.
+    Pre-Mortem Risk Analysis
+        Imagine it is 6 months from now and [project/launch] has completely failed. List the 5 most plausible root causes of failure, rank them by likelihood × impact, and propose one low-cost safeguard or early-warning metric for each.
+    Offer & Positioning Stress-Test
+        Evaluate this product/consulting offer: [target customer, problem, deliverable, price]. Diagnose where the value proposition is vague, why a buyer would stall or say no, and suggest 2 ways to increase perceived leverage or reduce buyer risk without lowering price.
+    Decision Matrix Builder
+        Help me decide between [Option A], [Option B], and [Option C] for [goal]. Define 5 weighted evaluation criteria (summing to 100%), score each option with brief justification, identify the hidden trade-off in the winner, and highlight what reversible test I can run before committing.
+
+4. Growth
+Geared toward distribution, audience feedback, and compounding traction.
+    Content Multiplication Engine
+        Take this core insight/piece [paste idea or article] and repurpose it into: (1) a punchy 1-paragraph hook, (2) a 5-point structured thread/carousel outline, (3) a contrarian angle that sparks discussion, and (4) one concrete reader takeaway or checklist.
+    Customer Discovery Interview Script
+        Write a 15-minute non-leading interview script to validate [problem/product] with [target persona]. Focus strictly on past behavior and current workarounds—zero hypothetical "would you buy this?" questions.
+    Bottleneck & Funnel Audit
+        Here are my current metrics across [awareness → interest → conversion → retention]: [insert numbers/notes]. Identify the single biggest leverage point (the constraint choking the rest of the funnel), diagnose 3 likely causes, and propose 2 fast experiments to test this week.
+
+5. Productivity
+Designed to eliminate low-leverage work, tighten execution, and run repeatable reviews.
+    Weekly Leverage & Pruning Audit
+        Here is my task list and calendar commitments for the week: [paste list]. Categorize each item into: High-Leverage (moves the needle), Delegate/Automate, Batch, or Eliminate. Flag any "busy work" disguised as progress and suggest a single daily priority for the next 3 days.
+    SOP / Checklist Extractor
+        Convert this messy description of a recurring task into a clean, repeatable Standard Operating Procedure (SOP) with: prerequisites, numbered steps, quality-check criteria, and common pitfalls to avoid.
+        [paste process]
+    Meeting Notes → Action Register
+        Extract from this transcript/notes: (1) Decisions made, (2) Action items (formatted as Owner | Task | Deadline), (3) Open questions requiring follow-up, and (4) Parking lot items that don't need immediate attention.
+        [paste notes]
+
+6. AI Tools
+Meta-prompts for getting better output from LLMs, CLI tools, and automation pipelines.
+    Prompt Architect / Optimizer
+        Rewrite the prompt below to produce more accurate, deterministic, and structured output. Add explicit constraints, edge-case handling, and a clear output schema. Then explain the 2–3 weakest spots in my original prompt.
+        [paste prompt]
+    Spec-by-Interview
+        I want to build [tool/script/workflow], but my requirements aren't fully baked. Interview me one question at a time (focusing on constraints, inputs/outputs, failure modes, and non-goals) until you have enough to write a complete technical spec.
+    CLI / Automation Wrapper
+    Take this manual prompt [paste prompt] and convert it into: (1) a reusable Claude Code slash command Markdown file (.claude/commands/[name].md) using $ARGUMENTS, and (2) a pipe-friendly Bash function using claude -p with sensible defaults and error handling.
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------

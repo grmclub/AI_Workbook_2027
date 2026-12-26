@@ -36,7 +36,47 @@ Quick Tip for Shell Pipes
 
     Check exit codes and silence chatter: In automated cron jobs or CI pipelines, pair -p with explicit instructions like "Output only the Markdown table with no intro or outro" so downstream scripts don't trip on conversational framing.
 -------------------------------------------------
+
+
+# Ask Claude about piped output with a custom question
+# Usage: cat server.log | cask "why did latency spike at 14:00?"
+cask() {
+  local prompt="${1:-Summarize the key points and anomalies in this input.}"
+  claude -p "$prompt"
+}
+
+# Compare two CSVs or files for structural/value anomalies
+cdiff() {
+  diff -u "$1" "$2" | claude -p "Summarize the meaningful differences between these two files and flag any unexpected changes."
+}
+
+# Quick code review of a single file without editing
+creview() {
+  claude -p "Review @$1 for bugs, race conditions, and maintainability issues. Do not edit the file."
+}
 -------------------------------------------------
+# Pipe logs in to diagnose errors
+alias clog='claude -p "Analyze these logs: list error patterns, timeline, root cause, and likely fix. Be concise."'
+
+# Draft a commit message from staged changes
+alias ccommit='git diff --staged | claude -p "Write a concise, conventional commit message for these staged changes. Output only the message."'
+
+--code logic
+Walk me through how $ARGUMENTS works in this codebase:
+- Entry point and call chain
+- Key data structures or state mutations
+- Error-handling paths
+- Any non-obvious gotchas
+
+Do not modify any files.
+
+--code review
+Review the current `git diff` for:
+1. Logic bugs or edge cases
+2. Unintended behavior changes or broken public interfaces
+3. Opportunities to simplify without adding external dependencies
+
+Keep the summary concise and list specific file/line numbers.
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
