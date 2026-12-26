@@ -67,6 +67,26 @@ Context and Memory Management
 
 
 -------------------------------------------------
+How AI Agents Actually Work (In 4 Minutes)
+https://www.youtube.com/watch?v=QXOWzsLWTng
+
+### The Anatomy of an AI Agent
+
+An AI agent is not an autonomous robot, but a system of five components that allow a language model to perform tasks beyond simple text generation. By moving beyond a single response, agents can iterate on goals until completion.
+
+### The Five Core Components
+
+- **The Brain (LLM):** A large language model that predicts the next logical step based on user goals. It is designed for fluency, not inherent accuracy, and relies on external systems to interact with the world.
+- **The Tools:** Software interfaces (e.g., web search, code execution, file reading) that the LLM 'orders' to perform actions. The LLM writes the request, and standard code executes the command.
+- **The Loop:** The engine of the agent that enables it to think, act, observe results, and adjust. It treats failures as data to inform the next iteration, requiring defined limits to prevent infinite loops.
+- **The Memory:** The 'desk' of context available to the model. Because this space is limited, agents use external notes and summaries to retain information throughout long tasks.
+- **The Guardrails:** Safety protocols that require human approval for high-stakes actions, such as spending money or deleting files, ensuring the agent remains under control.
+
+### Best Practices for Working with Agents
+
+- **Provide Specificity:** Avoid vague requests. Provide concrete constraints like deadlines, budgets, or formatting requirements.
+- **Maintain Supervision:** Agents are fast and tireless but can be confidently wrong. Always verify the output of critical tasks.
+- **Start Small:** Test agents on low-stakes, simple tasks to build trust and understand the system's limitations before delegating complex workflows.
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
