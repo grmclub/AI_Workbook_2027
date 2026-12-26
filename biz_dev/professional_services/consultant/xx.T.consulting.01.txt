@@ -1,0 +1,105 @@
+-------------------------------------------------
+Everything I Learned at McKinsey in 23 Minutes
+https://www.youtube.com/watch?v=wZTtiAcdSRo
+
+Strategic business growth requires focusing resources on the most impactful 20% of activities, identifying and removing key constraints, and protecting time for deep, uninterrupted work on high-leverage goals.
+
+##Strategic Thinking and The 80/20 Principle
+Success at the highest level of business often requires applying the 80/20 principle recursively. By drilling down into the 80/20 of the 80/20, you eventually identify the "less than 1%"—the specific factors that drive disproportionate results.
+    Application: Identify the primary goal (e.g., profit or customer satisfaction), determine the 20% of inputs driving 80% of that output, and repeat the process until you land on a highly actionable lever.
+    Example: The restaurant chain Chilango succeeded by identifying that flavor drove satisfaction, specific meal components drove flavor, and dried chilies were the key ingredient that required direct sourcing from farmers.
+
+##Breaking Down Impossible Goals
+Large goals often feel impossible because they are viewed as a single, monolithic number. The solution is to decompose these goals into manageable, solvable components.
+    The 3172 Formula: Increase leads (3x), close rate (1.7x), and price (2x) to achieve a 10x total revenue uplift. While no single change is 10x, improving each component by these factors is achievable.
+    Leverage: Once the goal is broken down, focus on the most dominant acquisition channel and ensure pricing reflects the actual value delivered to the customer.
+
+##Identifying and Removing Constraints
+According to the Theory of Constraints, a business can only grow as fast as its biggest bottleneck. Improving non-critical areas is often a waste of time and resources.
+    The Diagnostic Question: Ask, "If every area of our business stayed at its current performance, which one area, if changed, would have the biggest impact?"
+    Focus: Once identified, direct all energy toward that constraint, whether it is a process, a key hire, or a pricing adjustment.
+
+##Scaling with Talent and Resource Allocation
+Exponential growth is driven by placing "10x people" in "10x seats"—the small number of roles that generate the vast majority of company value.
+    Hiring Strategy: High-performing individuals in critical roles can be up to nine times more productive than average. Paying a premium for this talent is often the most cost-effective move.
+    Budget Reallocation: Ruthlessly reallocate capital every year. Moving 10% of your budget toward high-impact areas rather than maintaining the status quo creates significantly more value over time.
+
+##Personal Performance and Execution
+To perform as an elite CEO, one must manage energy as an athlete would, prioritizing sleep and regular exercise to maintain cognitive capacity.
+    Bold Moves: Companies that commit to three or more "big bold moves" (e.g., new markets, major leadership changes) see their odds of reaching the top tier of their sector jump from 8% to 50%.
+    The 40/70 Rule: When making decisions, gather between 40% and 70% of available information, then use intuition to fill the gap rather than waiting for absolute certainty.
+    Distraction-Free Work: The average person loses a quarter of their time to distractions. Protect a 90-minute block at the start of each day for deep, uninterrupted work on your primary business constraint.
+-------------------------------------------------
+How To Think SO Clearly People Assume You're Brilliant
+https://www.youtube.com/watch?v=mjTgkm-h__M&pp=ugUEEgJlbg%3D%3D
+
+Systems thinking is the ability to identify hidden patterns within connected parts to make better decisions. By categorizing problems into four specific system types, you can apply the appropriate strategy to solve them effectively.
+Understanding Systems Thinking
+
+Systems thinking is the ability to observe hidden patterns and connections within a system—whether it is a business, a career, or a relationship—to predict outcomes before acting. Many people struggle with this because they misidentify the type of system they are in, fall for the 'cobra effect' (where perverse incentives cause unintended consequences), or fail to account for delayed feedback loops.
+The Four Types of Systems
+
+To navigate challenges effectively, you must identify which of the four system types you are currently facing:
+
+    Clear Systems: Cause and effect are obvious. The best approach is to follow established processes and use checklists to avoid human error.
+
+    Complicated Systems: Cause and effect are linked, but the connection is hidden. Success requires expert analysis or hiring specialists to identify the correct path.
+
+    Complex Systems: Cause and effect are only visible in hindsight. Because experts cannot guarantee results, you must run small experiments, stay adaptable, and course-correct frequently.
+
+    Chaotic Systems: The link between cause and effect is broken. The only priority is to act immediately to stabilize the situation and create safety before attempting to analyze the problem.
+
+The DART Framework
+
+To determine which system you are in, use the DART framework:
+
+    Deconstruct: Break the problem into sub-parts to see if they are stable or shifting.
+
+    Analyze: Determine if the connection between cause and effect is obvious, discoverable, emergent, or broken.
+
+    Recognize: Compare the current situation to past patterns you have encountered.
+
+    Test: Run the smallest possible experiment to gauge the system's reaction (unless the system is chaotic).
+
+Gaining Perspective
+
+Because it is difficult to see the 'train' you are currently on, you need external tools to gain the perspective of someone standing on the platform. The speaker recommends three methods: seeking mentors who have no stake in your story, relying on objective data rather than your own narrative, and using time as a benchmark to compare your current self against your past self.
+Final Takeaway
+
+Don't let binary choices or self-imposed limitations define your potential. Just as companies like Apple successfully blend luxury and mass-market production, you can redesign the mental system inside your own head to achieve outcomes you previously thought were impossible.
+-------------------------------------------------
+A 4-Step System to Process Information with Extreme Clarity
+
+First principles thinking breaks complex problems into their essential truths to foster innovation. Using a four-step framework—Decompose, Audit, Recombine, and Experiment—allows you to leverage AI to challenge assumptions and find breakthrough solutions.
+The Power of First Principles Thinking
+
+First principles thinking involves deconstructing complex problems into their fundamental truths rather than relying on conventions or analogies. This approach allows individuals to challenge deeply held assumptions, similar to how Elon Musk questioned rocket design or how Toyota revolutionized manufacturing by ignoring the conventions of the Detroit automotive industry. The goal is not to avoid failure, but to learn quickly why you were wrong and iterate toward a breakthrough.
+The D.A.R.E. Framework
+
+To apply this method systematically, use the D.A.R.E. framework. This process forces AI to act as a thought partner rather than a pattern-matching machine, ensuring you remain the ultimate decision-maker.
+
+    Decompose (D): Break the problem down into its smallest, most essential parts. Avoid conventional solutions and focus only on the core components required to function (e.g., instead of a studio and crew, a YouTube channel requires only a phone and a story).
+
+    Audit (A): Scrutinize every component identified in the decomposition phase. Determine which parts are objective facts and which are merely inherited conventions or assumptions that may no longer be true.
+
+    Recombine (R): Use your fundamental building blocks to create new, innovative solutions. Since AI can analyze vast combinations of data, it is particularly effective at helping you see how existing elements can be rearranged in novel ways.
+
+    Experiment (E): Design the fastest, cheapest tests to validate your new ideas before committing significant resources. Use AI to define the metrics that would either invalidate a solution or prove its viability.
+
+Practical Implementation with AI
+
+General AI models are designed to provide the most familiar, pattern-based answers, which can lead to average thinking. To counteract this, use the 'AIM' (Actor, Intention, Mission) prompt structure:
+
+    Actor: Assign the AI a specific, skeptical role (e.g., 'World-class first principles analyst' or 'Skeptical red team analyst').
+
+    Intention: Clearly state why you are performing the task and what you want to achieve.
+
+    Mission: Provide strict constraints, such as forbidding the AI from offering advice, solutions, or standard playbooks until the analysis is complete.
+
+Final Takeaway
+
+First principles thinking is a tool for long-term trajectory shifts rather than immediate success. Even with a high failure rate, identifying the fundamental truths of a problem significantly increases the likelihood of finding the 2% of ideas that can change your life or business.
+
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
