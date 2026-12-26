@@ -204,8 +204,123 @@ Final Takeaway:
 Mastering these five levels allows you to move beyond simple chat interactions and into building a personalized, automated ecosystem that functions 
 as a dedicated digital employee.
 -------------------------------------------------
+### Understanding Claude and Prompt Engineering
+
+Claude is an AI assistant developed by Anthropic that processes natural language and vast amounts of data using a token-based system. To get the best results, users should follow a five-part prompt structure:
+
+- **Role:** Assign a specific persona (e.g., "Act as a biology tutor").
+- **Task:** Define the clear objective.
+- **Context:** Provide relevant background information.
+- **Format:** Specify how the answer should be presented (e.g., table, web page).
+- **Goal:** State the desired outcome.
+
+### Practical Applications of Claude
+
+- **Academic Study:** Claude can organize large volumes of notes into study plans, summarize complex topics, and create interactive testing scenarios. Users should split files over 100 pages to ensure the AI can process images and diagrams.
+- **Career Development:** When job hunting, Claude can compare a CV against a specific job description to highlight missing qualifications and suggest improvements. Users should remove sensitive personal data before uploading and must verify all facts.
+- **Small Business Marketing:** Owners can upload sales data to generate insights, create 7-day social media plans, and even code simple web pages. Claude helps maximize small budgets by providing actionable, low-cost marketing strategies.
+- **Freelancing:** Beginners can use Claude to build service offerings, draft professional outreach messages, and plan a 30-day business strategy, focusing on selling solutions rather than the AI itself.
+
+### Best Practices for AI Integration
+
+- **Verification:** Claude can make mistakes or sound confident while being incorrect. Always verify facts, links, and code against trusted sources.
+- **Human Oversight:** AI should be treated as a tool for drafting and automation; the final decision, creative voice, and quality control must remain with the human user.
+- **Skill Development:** Success with AI requires learning to give clear instructions, understanding the specific problems being solved, and delegating repetitive tasks to the machine.
+
+### Getting Started
+
+To begin, users can utilize a 7-day plan: set up an account, write one clear prompt, solve a real problem, create something useful, identify a project idea, build that project, and share it for feedback. The goal is to move beyond passive learning and use the tool to create tangible value.
+
 -------------------------------------------------
+Claude for Beginners: Full Course (2026)
+https://www.youtube.com/watch?v=KehcONjBUE8
+
+Moving from the web to the Claude desktop app unlocks advanced productivity features like Projects, Skills, and automated Scheduled Tasks that allow you to build custom AI agents without writing any code.
+Getting Started with the Claude Desktop App
+
+To maximize productivity, users should transition from the web version to the Claude desktop app. Key initial setup steps include:
+
+    Privacy: Navigate to Settings > Privacy and disable "Help improve our AI models" to prevent your chat data from training future models.
+
+    Usage: Monitor your session limits under the Usage tab to understand token consumption. A $20/month plan is recommended for most users.
+
+    Memory & Instructions: Use the import feature to bring in context from other AI platforms. Fill out the "Instructions for Claude" box to define your communication style, default response length, and hallucination-prevention habits.
+
+    Model Selection: Choose based on a trade-off between speed and capability. "Sonnet" is generally recommended as a balanced, high-performing option compared to the faster but less capable "Haiku" or the slower, more expensive "Opus."
+
+    Voice Dictation: Use the microphone button to dictate prompts, as speaking is significantly faster than typing for most users.
+
+Advanced Workflow Features
+
+    Projects: Create self-contained environments by attaching specific folders from your desktop. This allows Claude to reference documents (PDFs, Excel, Word), images, and specific project knowledge consistently across sessions.
+
+    Skills: Develop "reusable playbooks" to teach Claude how to perform specific tasks. Skills ensure consistent output for recurring workflows. It is best to document a full manual process first, then ask Claude to convert that process into a skill at the end.
+
+    Connectors: Integrate Claude directly with third-party apps like Google Calendar, Gmail, or Spotify, allowing the AI to read and write data across your digital ecosystem.
+
+    Artifacts: Use these for data visualization. By requesting an "artifact," Claude generates a mini-website or interactive dashboard rather than a long wall of text, making data easier to filter and share.
+
+    Scheduled Tasks: Automate recurring work by setting tasks to run at specific times (e.g., 9:00 a.m.). Note that your computer must be awake for these to trigger.
+
+Hidden Features and Best Practices
+
+    Incognito Mode: Click the ghost icon in the top right for private sessions that are not saved to history or used for training.
+
+    Research Mode: Activate this via the plus button to deploy a team of agents that can analyze hundreds of sources for deep-dive reports.
+
+    Multi-tasking: Use the three-dot menu on chat history to open specific conversations in new windows.
+
+    Safety Warning: Be cautious when downloading community-shared skills or plugins, as they are text-based and could potentially contain malicious code. Always prefer creating your own workflows.
+
+Building an AI Job Search Agent
+
+By combining these features, you can build a powerful, automated job search agent:
+
+    Project Context: Store CVs, cover letters, and job specs in a dedicated project folder.
+
+    Skill Implementation: Create a "Job Fit Traffic Light" skill that automatically categorizes job descriptions as green (good fit), amber, or red (bad fit).
+
+    Data Gathering: Use the Indeed connector to pull live job listings based on your profile.
+
+    Automated Reporting: Set a scheduled task to aggregate these jobs and your traffic-light analysis into a daily "Artifact" presentation, allowing you to review potential roles efficiently every morning.
+
+
 -------------------------------------------------
+Learn 97% of Claude in Under 16 Minutes
+https://www.youtube.com/watch?v=wZeOwqmSw84
+
+Claude offers powerful automation features that go beyond basic chat. By leveraging connectors, project-specific contexts, and desktop automation tools, users can significantly boost their productivity and business operations.
+Initial Setup and Optimization
+
+    Memory Import: Users can migrate preferences and history from ChatGPT to Claude by importing data through the settings menu. Simply paste the output from ChatGPT into the Claude memory box to complete the transfer.
+
+    Model Selection: Optimize performance by choosing the right model: Haiku (fast/cheap for data), Sonnet (balanced for daily tasks), or Opus (complex tasks). Alternatively, use the adaptive thinking mode.
+
+Productivity Connectors
+
+    Gmail & Calendar: Connect your Google workspace via the 'Connectors' tab. This allows Claude to summarize emails, search your inbox, and manage your calendar, including analyzing time allocation against your quarterly goals.
+
+    Chrome Extension: This tool automates browser-based tasks, enabling Claude to scrape websites, analyze spreadsheet patterns, and click through site elements automatically.
+
+Advanced Automation and Development
+
+    Artifacts & Visuals: Claude can generate interactive apps and visuals directly within the chat, turning text-based information into clickable, educational diagrams.
+
+    Projects: Create dedicated folders for specific initiatives by uploading PDFs, transcripts, and instructions. Use system prompts to ensure consistent, project-specific behavior.
+
+    Cowork & Task Scheduling: The desktop-only 'Cowork' feature allows Claude to execute multi-step tasks—like pulling sales data and posting to Slack—directly on your computer. You can also schedule these tasks to run automatically at specific times.
+
+    Claude Dispatch & Channels: Control your computer remotely via your phone or messaging apps like Telegram and Discord by pairing them with Claude Code.
+
+    Claude Code: Transform into an AI developer by using Claude to write and build software in plain English. This can be done via the terminal or within the Claude desktop app.
+
+Advanced Features and Design
+
+    Voice Mode: Use desktop or mobile voice input to talk to Claude, which is often faster than typing and allows for messy, stream-of-consciousness input.
+
+    Skills: Train Claude on repeatable tasks or install community-shared skills from GitHub, such as the 'Humanizer' tool, which refines AI writing to sound more natural.
+
+    Claude Design: Access claude.ai/design to generate pitch decks, one-pagers, and landing page mock-ups. The tool can mirror your existing brand style and is integrated with Adobe technology.
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
