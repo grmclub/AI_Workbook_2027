@@ -32,6 +32,18 @@ Key Takeaways
 
     Avoid Over-Engineering: Periodically audit your skills to ensure they aren't outdated. Advanced models often perform better when not constrained by legacy instructions that were written for less intelligent versions of the software.
 -------------------------------------------------
+--summarize ben afflecks description of AI
+https://www.youtube.com/watch?v=EnQdXrMUoYY
+
+Ben Affleck describes AI as a craftsman, not an artist—a useful tool that can imitate patterns and automate tedious post-production work, but lacks the taste, judgment, and originality required to create real art. 
+His perspective comes from both public interviews (notably at a CNBC conference and following the 2026 sale of his AI startup, InterPositive, to Netflix) and hands-on experience building filmmaking models. Key points from his description include: 
+    • Imitation vs. True Creativity: Affleck notes that AI models are essentially "a library of vectors of meaning and transformers that interpret context," meaning they only cross-pollinate existing material rather than inventing something new. As he put it, "AI can write you excellent imitative verse that sounds Elizabethan. It cannot write you Shakespeare." 
+    • Art Is Knowing When to Stop: He argues that real artistry comes down to human taste—specifically, "knowing when to stop"—which he believes AI struggles with due to a lack of consistency, control, and subjective judgment. 
+    • Additive, Not a Replacement: Rather than generating movies from scratch via text prompts, Affleck views AI as an additive post-production aid. With his company InterPositive, he built deliberately small, controllable models trained solely on a film’s own dailies to handle practical fixes like relighting, reframing, wire removal, color mixing, and background enhancements. 
+    • Lowering Barriers to Entry: He predicts AI will impact visual effects and speed up production timelines (e.g., turning around prestige TV seasons faster), while lowering financial barriers so smaller creators can more easily make films. 
+    • Pragmatic Concerns Over Sci-Fi Fears: Affleck dismisses "Skynet" doomsday scenarios and criticizes tech leaders who hype the idea of wiping out half of white-collar jobs. Instead, his real-world worries center on education, responsible use, and "learned helplessness"—pointing to issues like the sharp rise in college A's over recent years. 
+You can watch a brief clip summarizing his view on the limits of AI in filmmaking in Ben Affleck says AI is only good for basic things, not making movies, which directly highlights his argument that AI serves as a supportive tool rather than a replacement for human filmmakers.
+
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
