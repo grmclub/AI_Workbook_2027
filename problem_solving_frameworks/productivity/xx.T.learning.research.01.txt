@@ -1,0 +1,60 @@
+
+-------------------------------------------------
+How to Learn Anything 10x Faster: 
+
+01 - Use Chunking: Break large subjects into smaller, connected units 
+	(e.g., Psychology → Memory → Attention → Learning → Emotions → Behaviour) so working memory isn't overloaded. 
+
+02 - Use the Feynman Technique: Close your notes and explain the concept in plain language as if teaching a 5-year-old; 
+     jargon or stalling exposes gaps to revisit (Go back → Learn it → Explain it again). 
+		   
+03 - Use the SQ3R Method: Turn passive reading into an active loop for dense material: 
+     Survey → Question (turn headings into questions) → Read → Recite (recall closed-book) → Review.
+	 
+04 - Use Active Recall: Retrieve answers before reopening notes 
+     ("What did I just learn?", "Can I explain it without looking?") to strengthen memory traces. 
+
+05 - Mind Map What You Learn: Move past linear notes by branching outward 
+     (Main Idea → Key Concepts → Examples → Connections → Details) with arrows and keywords. 
+
+06 - Use the Leitner System: Route flashcards across 5 intervals 
+     (Box 1: daily, 
+	  Box 2: 2–3 days, 
+	  Box 3: weekly, 
+	  Box 4: 2 weeks, 
+	  Box 5: monthly); 
+	  advance on right answers, reset to Box 1 on misses. 
+
+07 - Follow a Spaced Review Cycle: Replace cramming with retrieval on Day 1 → Day 3 → Day 7 → Day 14 → Day 30 
+     (Learn → Forget a little → Retrieve → Strengthen). 
+
+How to Operationalize This (Especially for Technical Topics)
+    • Collapse overlapping loops: SQ3R, Active Recall, and the Feynman Technique are all variants of retrieval practice-use SQ3R for intake, Feynman for mental models, and Leitner/spaced intervals for retention. 
+
+    • Pair with your workflow: For coding, CLI habits, or Claude Skills, treat each module as a chunk, write a 3-line Feynman summary in your own words (no copy-paste), and run a 5-minute Day 1 / 3 / 7 / 14 / 30 recall drill before looking at docs.
+
+-------------------------------------------------
+--How to Learn Any Skill in Just 20 Hours
+
+01 — You Are Not Bad at Learning: Most people stall in "tutorial prep" instead of practicing; shift from collecting resources to learning by doing.
+
+02 — Break It Down: Decompose a big skill into sub-skills (like notes, rhythm, and hand coordination for piano) and hit the 20% that yields the fastest early progress.
+
+03 — Learn Enough to Fix Your Mistakes: Build just enough baseline knowledge to spot errors, then iterate through Learn → Practice → Make Mistakes → Correct → Repeat.
+
+04 — Make Distractions Impossible: Cut interruptions—put the phone away, silence notifications, lock onto one task, and run a 45-minute timer so practicing beats procrastinating.
+
+05 — Put In 20 Focused Hours: Commit to deliberate practice on one skill (e.g., 1 hr/day for 20 days or 40 min/day for 30 days) to clear the beginner wall rather than chasing perfection. 
+
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
