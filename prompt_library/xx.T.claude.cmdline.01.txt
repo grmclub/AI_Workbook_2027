@@ -1,0 +1,85 @@
+
+-------------------------------------------------
+--claude command line basic commands
+
+1. Terminal Commands (Launching & Automation)
+Run these directly from your shell inside a project directory.
+
+=================================================================================================================
+Command	                              | What It Does
+=================================================================================================================
+claude	                              | Start an interactive session in the current directory.
+claude "fix the build error"	      | Start an interactive session pre-loaded with an initial prompt.
+claude -p "summarize git log"	      | Headless/Print mode: Run a one-shot prompt, print the result, and exit (great for pipes & scripts).
+cat app.log | claude -p "list errors" | Pipe stdout directly into Claude Code for quick log analysis or filtering.
+claude -c	                          | Continue your most recent conversation in the current directory.
+claude -r	                          | Resume a previous session via an interactive picker (or pass a session ID).
+claude --model sonnet	              | Start with a specific model alias (opus, sonnet, haiku, fable).
+claude --effort low	                  | Set the adaptive thinking effort level (low, medium, high, xhigh, max) at launch.
+claude --permission-mode plan	      | Start in read-only Plan Mode so Claude outlines changes before editing files.
+claude update	                      | Update Claude Code to the latest version.
+claude doctor	                      | Diagnose installation, authentication, and environment issues.
+
+2. Essential In-Session Slash Commands
+Type / inside an active Claude Code session to manage context, costs, and configuration.
+Context & Session Control
+    • /init — Scans your repo and generates a starter CLAUDE.md file with build/test commands and conventions.
+    • /clear — Wipes the current conversation history to start a fresh task without restarting the CLI.
+    • /compact [focus] — Summarizes older turns to free up context window space (optionally specify what to preserve, e.g., /compact keep the API schema).
+    • /context — Visualizes what is currently consuming your context window.
+    • /rewind — Roll back both the conversation and file edits to an earlier checkpoint.
+    • /resume — Switch to a different saved session.
+Models, Cost & Configuration
+    • /model — Switch the active model mid-session.
+    • /effort — Adjust adaptive thinking effort interactively.
+    • /cost — Check token usage and estimated cost for the current session.
+    • /status — Show active version, model, account, and connectivity.
+    • /permissions — View or modify allowed/denied shell commands and tool permissions.
+    • /mcp — Inspect and manage connected MCP servers.
+    • /exit (or Ctrl + D) — Quit the session.
+
+3. Keyboard Shortcuts & Quick Prefixes
+    • ! (at start of prompt) — Run a bash command directly (e.g., !git status or !pytest) and inject its output into context.
+    • @ — Reference a specific file or directory with autocomplete (e.g., @src/main.cpp).
+    • Shift + Tab — Cycle permission modes (Normal → Auto-accept edits → Plan Mode).
+    • Esc — Interrupt Claude mid-generation.
+    • Esc twice — Open the /rewind menu to jump back to an earlier prompt/state.
+    • Ctrl + R — Reverse-search your prompt history.
+
+-------------------------------------------------
+### Understanding Claude and Prompt Engineering
+
+Claude is an AI assistant developed by Anthropic that processes natural language and vast amounts of data using a token-based system. To get the best results, users should follow a five-part prompt structure:
+
+- **Role:** Assign a specific persona (e.g., "Act as a biology tutor").
+- **Task:** Define the clear objective.
+- **Context:** Provide relevant background information.
+- **Format:** Specify how the answer should be presented (e.g., table, web page).
+- **Goal:** State the desired outcome.
+
+### Practical Applications of Claude
+
+- **Academic Study:** Claude can organize large volumes of notes into study plans, summarize complex topics, and create interactive testing scenarios. Users should split files over 100 pages to ensure the AI can process images and diagrams.
+- **Career Development:** When job hunting, Claude can compare a CV against a specific job description to highlight missing qualifications and suggest improvements. Users should remove sensitive personal data before uploading and must verify all facts.
+- **Small Business Marketing:** Owners can upload sales data to generate insights, create 7-day social media plans, and even code simple web pages. Claude helps maximize small budgets by providing actionable, low-cost marketing strategies.
+- **Freelancing:** Beginners can use Claude to build service offerings, draft professional outreach messages, and plan a 30-day business strategy, focusing on selling solutions rather than the AI itself.
+
+### Best Practices for AI Integration
+
+- **Verification:** Claude can make mistakes or sound confident while being incorrect. Always verify facts, links, and code against trusted sources.
+- **Human Oversight:** AI should be treated as a tool for drafting and automation; the final decision, creative voice, and quality control must remain with the human user.
+- **Skill Development:** Success with AI requires learning to give clear instructions, understanding the specific problems being solved, and delegating repetitive tasks to the machine.
+
+### Getting Started
+
+To begin, users can utilize a 7-day plan: set up an account, write one clear prompt, solve a real problem, create something useful, identify a project idea, build that project, and share it for feedback. The goal is to move beyond passive learning and use the tool to create tangible value.
+
+
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
