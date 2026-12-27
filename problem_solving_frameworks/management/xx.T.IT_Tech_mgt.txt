@@ -1,0 +1,159 @@
+
+-------------------------------------------------
+- IT tech team lead Management worker skills
+
+IT tech team leads need a mix of technical credibility, people management, and delivery judgment—moving from writing all the code yourself to multiplying everyone else's output.
+
+Area | What Good Looks Like |Common Trap
+-Technical Direction| 
+Owning system architecture, code review standards, tech debt trade-offs, and incident response without micromanaging PRs.
+Becoming the bottleneck who approves every line or insists on building everything yourself.
+
+-People Management
+Running 1:1s, giving direct feedback, career leveling, unblocking juniors, and protecting focus time.
+Treating 1:1s as status updates or avoiding hard performance conversations.
+
+-Execution & Scope
+Breaking ambiguous goals into milestones, estimating risk, cutting scope early, and calling out slippages before deadlines.
+Saying "yes" to every stakeholder request and dumping the crunch on the team.
+
+-Cross-Functional Comms
+Translating latency, trade-offs, and outages into business impact for product, support, and leadership.
+Over-indexing on jargon or hiding bad news until launch week.
+
+-Hiring & Onboarding
+Writing clear specs, running calibrated interviews, and setting up docs/mentorship so new hires ship fast.
+Hiring only "rockstars" who mirror your exact style.
+
+Skills That Separate Strong Leads
+
+• Decision hygiene: Writing short RFCs/ADRs, stating assumptions, and knowing when a decision is reversible (move fast) vs. irreversible (slow down).
+• Operational empathy: Sharing on-call pain fairly, running blameless postmortems, and fixing systemic alerts instead of blaming engineers.
+• Delegation with guardrails: Handing over outcomes and constraints—not step-by-step instructions—and checking in at natural checkpoints.
+-------------------------------------------------
+RACI template  for a investment bank equities pre-trade risk check application
+
+Workstream / Deliverable
+1. Risk Policy & Control Framework
+2. Regulatory Mapping (15c3-5 / RTS 6 / FSA)
+3. Latency Budget & Throughput SLAs
+4. Risk Engine Architecture & Rule Logic
+5. Limit & Threshold Calibration (Credit/Fat-Finger)
+6. Dual-Control (4-Eyes) & RBAC Permissions
+7. Pre-Release Breach & Kill-Switch Testing
+8. Go-Live Readiness & Change Approval (CAB)
+9. Live Limit Updates & Intraday Overrides
+10. Emergency Kill-Switch Activation
+11. Audit Logging, Recon & Regulatory Reporting
+
+Involved teams:
+Front Office / Desk
+Market / Credit Risk
+Compliance / Legal
+PTRC Eng / Tech Lead
+QA / Sim Team
+Prod Support / SRE
+InfoSec / IAM
+
+
+Key Roles Defined
+
+• Front Office (FO) / Electronic Trading Desk: Defines trading workflows, order types, and latency budgets; acts as the business sponsor.
+• Market / Credit Risk (2nd Line): Owns risk policy, credit/notional limits, fat-finger thresholds, and regulatory risk governance.
+• Compliance / Legal: Validates regulatory alignment (e.g., SEC 15c3-5, FSA/TSE Arrowhead rules, short-sale/restricted list controls).
+• Trading Tech / PTRC Engineering (1st Line): Builds, maintains, and optimizes the low-latency risk engine and order gateway integration.
+• QA / Algo Testing & Simulation: Executes deterministic latency tests, kill-switch drills, and edge-case breach simulations.
+• Production Support / SRE (L1/L2): Manages live monitoring, parameter changes, kill-switch execution, and incident triage.
+• Information Security / IAM: Governs role-based access control (RBAC) and dual-control (four-eyes) workflows for limit overrides.
+
+-------------------------------------------------
+expand this into a detailed project phase RACI or control-by-control matrix (credit, price collar, ADV, duplicate order, kill-switch).
+Control-by-Control Governance Matrix
+
+Pre-Trade Risk Control
+Control Intent & Trigger
+1. Credit / Gross & Net Notional Limit
+Blocks orders exceeding client/desk intraday buying power or exposure caps.
+
+2. Single Order Max Quantity / Value
+Prevents single-clip fat-finger size or notional spikes per order.
+
+3. Price Collar / Away-from-Market
+Rejects limit orders priced X% above/below NBBO, last sale, or exchange daily limit.
+
+4. % of ADV (Average Daily Volume)
+Flags or blocks orders exceeding a set % of rolling 20/30-day ADV to prevent market impact.
+
+5. Order Rate / Message Throttle
+Caps orders/cancels per second per session/algo to prevent runaway loops.
+
+6. Duplicate Order Detection
+Blocks identical symbol/side/qty/price orders submitted within a rolling millisecond window.
+
+7. Restricted / Watch List & Sanctions
+Blocks trading in MNPI-restricted, firm-prohibited, or sanctioned tickers.
+
+8. Short Sale Locate & Uptick Rules
+Verifies locate ID availability and enforces short-sale price restrictions (Reg SHO / TSE).
+
+9. Wash Trade / Self-Match Prevention
+Blocks or cancels crossing orders originating from the same beneficial owner/firm ID.
+
+10. Global / Desk / Account Kill-Switch
+Immediate hard-block of new orders + mass cancel-on-disconnect/trigger at gateway.
+
+-------------------------------------------------
+define role of an RTB tech lead
+
+An RTB (Run-the-Bank) Tech Lead in an investment bank is the senior technical owner responsible for the stability, resilience, regulatory compliance, and day-to-day operational health of live production systems—ensuring trading, risk, and settlement platforms run without disruption while bridging production support and core development.
+In investment banking technology, organizations split work between CTB (Change-the-Bank) (new features, greenfield builds, architecture evolution) and RTB (Run-the-Bank) (production stability, incident resolution, regulatory/exchange upgrades, capacity, and lifecycle maintenance).
+
+Core Responsibilities
+
+• Production Stability & Incident Command: Act as the senior technical escalation point (L3/SRE lead) during high-severity outages (Sev-1/Sev-2), leading live bridge triage, immediate mitigation (failovers, kill-switches, config rollbacks), and blameless post-incident reviews (PIRs).
+
+• CTB-to-RTB Handover & Operational Readiness: Gatekeep new releases from CTB engineering teams—enforcing production readiness reviews (PRRs), observability/alerting coverage, runbooks, disaster recovery (DR) tests, and rollback plans before go-live.
+
+• Regulatory, Exchange & Mandatory Upgrades: Own non-discretionary changes that keep the bank legally and technically connected to markets—such as exchange protocol updates (e.g., TSE Arrowhead, FIX upgrades), OS/database patching, TLS/certificate rotations, and audit remediations.
+
+• Toil Reduction & Reliability Engineering: Identify recurring manual interventions, flaky batch jobs, or alert noise and drive permanent code fixes or automation rather than accepting perpetual manual workarounds.
+
+• Capacity, Latency & DR Governance: Track throughput headroom (e.g., triple-witching, market-open spikes, earnings days), run periodic DR/failover drills, and enforce SLA/SLO compliance across upstream and downstream dependencies.
+
+• Stakeholder & Risk Communication: Translate live technical incidents and systemic risks into clear business impact for Front Office desks, Market/Credit Risk, and Technology Management.
+-------------------------------------------------
+RTB Tech Lead vs. CTB Tech Lead
+
+Dimension
+RTB (Run-the-Bank) Tech Lead
+CTB (Change-the-Bank) Tech Lead
+
+-Primary Mandate
+Uptime, latency stability, operational risk control, and zero-defect production execution.
+Delivering new business capabilities, client features, and architectural modernization.
+
+-Time Horizon
+Intraday to quarterly (live market hours, weekend releases, DR cycles, audit deadlines).
+Multi-month to multi-year project roadmaps and product releases.
+
+-Success Metrics
+Mean Time to Recovery (MTTR), incident count, SLA adherence, zero audit findings, low manual toil.
+On-time feature delivery, business revenue/flow enablement, architectural scalability.
+
+-Key Daily Partners
+L1/L2 Prod Support, SRE, Infrastructure/Network, Risk/Compliance, Exchange Ops.
+Product Owners, Quant/Algo Devs, Front Office Sponsors, Enterprise Architects.
+
+-Code Focus
+Hotfixes, observability/telemetry, automation scripts, resilience patterns, tech-debt remediation.
+Core domain logic, new APIs, pricing/execution engines, greenfield services.
+
+
+
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+
+
