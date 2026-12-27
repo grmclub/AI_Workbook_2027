@@ -1,0 +1,43 @@
+
+-------------------------------------------------
+## electrical engineering projects management
+
+Electrical engineering project management centers on coordinating hardware, power, and control systems under strict safety codes, supply-chain lead times, and physical commissioning gates. Unlike pure software sprints, late changes on a PCB, switchgear panel, or substation layout can trigger costly redesigns and schedule slips.
+
+Core Phases & Deliverables
+
+Phase
+Key Activities
+Main Risks & Controls
+
+-Scope & Codes
+Define load profiles, voltage levels, fault ratings, and applicable standards (e.g., IEC, IEEE, NEC, or local grid rules).
+Unclear interfaces with civil/mechanical trades; lock ICDs (Interface Control Documents) early.
+
+-Design & Reviews
+Schematics, BOMs, simulations, panel layouts, protection studies, and formal PDR/CDR gates.
+Component obsolescence and long-lead parts; maintain approved vendor lists and alternates.
+
+-Procurement & Fab
+RFQ evaluation, FAT (Factory Acceptance Testing), vendor expediting, and logistics.
+
+-Tariff/lead-time shocks; track critical-path items (transformers, ASICs, HV gear) weekly.
+
+-Install & SAT
+Cabling, grounding, terminations, Site Acceptance Testing, and energization procedures.
+Permit holds, lockout/tagout (LOTO) gaps, and rework from undocumented field tweaks.
+
+-Handover
+As-builts, arc-flash/relay settings, spare parts, O&M manuals, and warranty closeout.
+Incomplete documentation delaying final sign-off or operations readiness.
+
+-------------------------------------------------
+
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
