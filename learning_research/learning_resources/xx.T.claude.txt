@@ -1,0 +1,38 @@
+
+-------------------------------------------------
+9 youtube channels that teach claude better than paid courses
+
+1. Claude (Official) — official demos, workflows, and feature walkthroughs
+https://www.youtube.com/@claude
+
+2. Nick Saraev — full multi-hour Claude Code courses, MCP, and real projects
+https://www.youtube.com/@nicksaraev
+
+3. Nate Herk — beginner-friendly Claude Code and AI automation tutorials
+https://www.youtube.com/@nateherk
+
+4. IndyDevDan — agentic engineering, context engineering, and sub-agents
+https://www.youtube.com/@IndyDevDan
+
+5. Cole Medin — combining Claude Code with MCP servers, RAG, and agent workflows
+https://www.youtube.com/@colemedin
+
+6. Matthew Berman — fast breakdowns and comparisons whenever Claude ships updates
+https://www.youtube.com/@matthew_berman
+
+7. Net Ninja — clean step-by-step Claude Code playlist (setup, CLAUDE.md, MCP)
+https://www.youtube.com/@NetNinja
+
+8. freeCodeCamp.org — full multi-hour Claude Code and certification courses
+https://www.youtube.com/@freecodecamp
+
+9. Tech With Tim — practical deep dives on Claude Code skills, plugins, and memory
+https://www.youtube.com/@TechWithTim
+
+10. Bonus: Fakhre Alam — AI tools tested and explained simply through threads, demos, and visual guides
+https://fakhr.si
+
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
+-------------------------------------------------
