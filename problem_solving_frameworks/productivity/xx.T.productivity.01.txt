@@ -182,6 +182,9 @@ Practical Critique & Where It's Strongest
     • Blind spot: Identity-first framing can slip into rumination or over-indexing on narrative if you don't enforce a hard cutoff between the reset day and shipped artifacts. A clean rule for a transition or launch window is to cap the reset at one day, keep the Anti-Vision/Vision to two lines, and treat the monthly project's deliverable as the sole proof of the new identity.
 	
 -------------------------------------------------
+
+
+
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
