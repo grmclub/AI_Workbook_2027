@@ -108,6 +108,38 @@ Always verify the content, references, figures and numerical values in AI-genera
 Check the final exported slides before presenting, as some visual elements may become static images in PowerPoint.
 Most importantly, understand everything you intend to present. Your examiners will be asking you the questions.
 -------------------------------------------------
+6 claude prompts to create professional presentations
+
+1. Plan Your Presentation
+Paste into Claude:
+Act as a presentation expert. Help me plan a presentation about [TOPIC]. Set the main goal, target audience, key message, important points, and the best number of slides. Then create a clear plan for every slide. Make the presentation professional, interesting, and easy to follow.
+
+2. Build the Slide Structure
+Paste into Claude:
+Create a complete slide-by-slide outline for a presentation about [TOPIC]. For every slide, give me a strong title, its main purpose, the key message, and the important information to include. Make sure each slide connects naturally to the next one, from the opening to the final slide.
+
+3. Use Storytelling
+Paste into Claude:
+Turn [TOPIC] into an interesting presentation using this order: Hook → Problem → Insight → Solution → Conclusion.
+Build a clear story that catches attention and keeps the audience interested. Make the main idea easy to understand and remember. Keep the tone professional and convincing.
+
+4. Choose the Visual Style
+Paste into Claude:
+Act as a presentation designer. Suggest a visual style for my presentation about [TOPIC]. For each slide, recommend the best layout, text placement, charts, diagrams, icons, and images. Use a clean and modern design with matching colors and fonts. Make every slide easy to read and avoid too much information on one slide.
+
+5. Write All Slide Content
+Paste into Claude:
+Write the full content for every slide in my presentation about [TOPIC]. Create clear titles, short explanations, and simple bullet points. Adapt the language and examples to [AUDIENCE]. Make each slide useful and interesting without adding too much text.
+
+6. Improve the Slide Content
+Paste into Claude:
+Act as an experienced presentation editor. Improve the content below so it works well on presentation slides. Remove repeated or unnecessary words, make the main points stronger, and improve the order of ideas. Keep each slide focused on one clear message. Make the text short, clear, and easy to read without removing important information.
+Content: [PASTE YOUR CONTENT HERE]
+
+7. Create the PowerPoint File
+Paste into Claude:
+Use all the work above to create a complete PowerPoint presentation that I can download as a .pptx file.
+Design every slide with a professional layout, clear fonts, and matching colors. Add useful images, charts, or diagrams where needed. Include short speaker notes for each slide. Keep the design consistent, avoid unnecessary details, and make the final presentation ready to use.
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
