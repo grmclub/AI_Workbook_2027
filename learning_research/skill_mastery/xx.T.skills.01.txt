@@ -20,6 +20,32 @@ Use these prompts and see the results yourself
 
 
 -------------------------------------------------
+🚨 BREAKING: Gemini can now teach you straight from your CLASS NOTES like a PhD-level tutor. For free.
+These 7 prompts take messy pages → a full study system:
+Upload your notes first. Then run this.
+
+1/ The Exam Study System
+"Act as a university tutor and learning scientist. Build a complete study system from the notes I upload for my exam in [subject]. Analyze the topics covered, the gaps, the weight of each unit, and the days I have left. Design a topic map, a daily plan, practice questions, short review sessions, a mistakes log, and a final mock exam with an answer key."
+
+2/ The Class Notes Cleanup
+Paste to Gemini:
+"Act as an academic editor. Rewrite the class notes I upload into clean study pages. Find the half sentences, the missing definitions, the repeated ideas, and the places where I clearly got lost. Give me a heading for each topic, a plain summary, the key terms, one worked example, and a short list of questions to take back to my teacher."
+
+3/ The Plain English Explainer
+"Act as a patient teacher. Explain the hardest concept in these notes as if I had never seen it: [concept]. Start with an everyday comparison, then the simple version, then the real definition, then one solved example with every step written out. Point out the mistake most students make, and ask me three questions to check that I followed."
+
+4/ The Practice Test Builder
+Paste to Gemini:
+"Act as an exam writer for [subject]. Create a practice test from the notes I upload. Match the level, the topics, the time limit, and the question style my teacher uses. Include ten multiple choice questions, four short answers, two long problems, and a scoring guide. Wait for my answers, grade them, and show me the exact page of my notes I should read again."
+
+5/ The Flashcard Engine
+"Act as a memory coach. Turn the notes I upload into a set of flashcards I can review in short sessions. Cover the definitions, the formulas, the dates, the cause and effect links, and the terms I mix up. Write one idea per card, a short answer, a memory trick, and a difficulty tag. Then plan which cards I see each day until the exam."
+
+6/ The Textbook Chapter Breaker
+"Act as a subject expert and study coach. Break the textbook chapter I upload into one sitting of work. Identify the main argument, the five ideas that matter, the diagrams worth redrawing, and the parts I can skim. Give me a reading order, a question to hold in mind for each part, a half-page summary, and a quick quiz."
+
+7/ The Last Week Plan
+"Act as an exam coach. Build my plan for the last seven days before the [subject] exam. Use the notes I upload, the topics I keep missing, my free hours, and the times of day I focus best. Give me daily blocks, one mock test, two review days, a short list of must-know facts, a rest rule, and what to read on the final morning."
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
