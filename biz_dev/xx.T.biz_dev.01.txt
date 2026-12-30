@@ -1,4 +1,6 @@
 
+
+https://www.facebook.com/GrowthRadars
 -------------------------------------------------
 🚨 AI can now set up a complete business for you in 24 hours.
 Here are 8 brutal prompts to use with Claude and turn any idea into revenue in 2026 👇
@@ -58,8 +60,126 @@ The plan must include and develop in depth the following areas:
 Be extremely specific with numbers, timelines, sequence of actions and expected monthly revenue curve whenever possible.
 Use a direct, no-fluff, operator tone — like you're explaining it to someone who has to execute it themselves starting next Monday.
 -------------------------------------------------
+🚨 BREAKING: Claude can now plan your side business, from your first idea to your first sale.
+The 8 prompts 👇🏽👇🏽
+
+1. PROMPTS 1 AND 2: PICK THE IDEA
+Prompt 1: Act as a business coach. My skills are [your skills], my free time is [hours per week], and my budget is [amount]. Give me 7 side business ideas I could start this month, and for each one say who pays, what they pay for, and how fast I could get the first sale.
+Prompt 2: Take idea number [number]. Describe my ideal first customer in detail: their problem, where they spend time online, what they already pay for, and the exact sentence they would use to describe what they need.
+
+2. PROMPTS 3 AND 4: THE OFFER
+Prompt 3: Write my offer for [idea]. Give me a clear name, one sentence on who it's for and the result they get, three things included, a simple price, and a guarantee that is honest and easy to keep.
+Prompt 4: Write the page or post that sells it: a headline, three short paragraphs about the problem, the solution and the proof I can show, and a call to action. Keep the language simple and do not exaggerate.
+
+
+3. PROMPTS 5 AND 6: FIND CUSTOMERS
+Prompt 5: List 10 places where [my ideal customer] already asks for help, such as groups, forums and communities. For each one, tell me how to be useful there without spamming.
+Prompt 6: Write 5 short messages I can send to people who might need this. Each one must sound human, mention one specific thing about them, and ask one easy question, under 50 words.
+
+4. PROMPTS 7 AND 8: FIRST SALE AND AFTER
+Prompt 7: Build me a 14-day plan to get my first sale. For each day give me one task under 45 minutes, and tell me which numbers to track.
+Prompt 8: Here are my results after 14 days: [messages sent, replies, calls, sales]. Tell me what is working, what is not, and the 3 changes to make in the next 14 days.
+
+5. BEFORE YOU START + YOUR TURN
+No AI plan guarantees income. Test with one small offer, keep your costs low, and check the rules for your country and your job before you charge anyone.
+
 -------------------------------------------------
+🚨 Stop asking AI how to make monȩy.
+Start selling AI-powered solutions to real businesses. Here are 10 business models 👇
+
+1/
+AI Agent Automation Agency
+Build AI agents that automate repetitive business tasks such as email management, customer support, scheduling, reporting and data entry.
+Target small businesses and agencies that still handle these tasks manually.
+Tools: OpenAI API, Claude, n8n, Make, Airtable and CRM integrations.
+Business model: Charge an initial setup fee and a monthly fee for maintenance and optimization.
+AI Sales and Lead Conversion Agency
+Build AI sales agents that engage website visitors, answer product questions, qualify potential customers, follow up with leads and book sales meetings.
+Target real estate agencies, marketing agencies, SaaS companies and service-based businesses.
+Tools: OpenAI API, Botpress, Voiceflow, n8n and HubSpot.
+Business model: Charge for implementation, monthly management and ongoing improvements.
+
+2/
+AI Receptionist and Voice Agent Agency
+Build AI-powered phone receptionists that answer incoming calls, handle customer enquiries, schedule appointments and provide round-the-clock support.
+Target dental clinics, restaurants, salons, hotels and local service businesses. Include a human handover option for complex enquiries.
+Tools: Vapi, Retell AI, Twilio, OpenAI API and Google Calendar.
+Business model: Charge a setup fee and a monthly subscription based on call volume.
+Industry-Specific AI SaaS
+Build specialized AI software that solves a specific problem within one industry.
+For example, a property listing assistant for real estate agents, a candidate screening assistant for recruiters or a booking assistant for hotels.
+Tools: Lovable, Bolt, OpenAI API, Supabase, Stripe and industry-specific integrations.
+Business model: Sell monthly or annual software subscriptions.
+
+3/
+AI Content Production Agency
+Help businesses and creators turn existing videos, podcasts and articles into short-form videos, social media posts, newsletters and blog content.
+Instead of selling individual posts, offer complete monthly content production packages.
+Tools: ChatGPT, OpusClip, Descript, Canva, ElevenLabs and Metricool.
+Business model: Charge monthly retainers based on content volume and services.
+AI Business Intelligence Agency
+Build systems that analyze company data, track performance, identify trends and automatically generate business reports.
+Connect sales, marketing and operational data to create dashboards that help business owners make informed decisions.
+Tools: OpenAI API, n8n, Google Analytics, Power BI, Looker Studio and Supabase.
+Business model: Charge for dashboard development, system integration and recurring reporting services.
+
+4/
+AI Education and Training Business
+Teach professionals and businesses how to use AI effectively, build AI agents and automate everyday workflows.
+You can create industry-specific courses, live workshops, corporate training programs and personalized consulting sessions.
+Tools: ChatGPT, Claude, n8n, Make, Loom, Teachable and Zoom.
+Business model: Sell online courses, paid memberships, workshops and corporate training packages.
+AI E-commerce Optimization Agency
+Help online stores improve their operations through AI-powered product descriptions, customer support, personalized recommendations, email campaigns and product visuals.
+Start by identifying problems in a store's existing customer journey and building automation around them.
+Tools: Shopify, ChatGPT, Klaviyo, Make, AI image generators and customer support automation tools.
+Business model: Charge project fees or monthly retainers for ongoing store optimization.
+
+5/
+AI Document and Administrative Automation Agency
+Build automated systems that extract, organize and process information from invoices, contracts, applications, receipts and business documents.
+Target accounting firms, insurance companies, logistics businesses and administrative teams. Include human approval for sensitive documents and financial transactions.
+Tools: OpenAI API, Google Document AI, n8n, OCR tools, Google Drive and Airtable.
+Business model: Charge implementation fees and recurring fees based on document processing volume.
+AI Market Research and Competitive Intelligence Agency
+Help businesses monitor competitors, pricing changes, industry trends, customer reviews and emerging market opportunities.
+Build automated research workflows that collect publicly available information and turn verified findings into actionable weekly or monthly reports.
+Tools: Perplexity, ChatGPT, Claude, Apify, n8n, Airtable and automated reporting tools.
+Business model: Sell recurring market intelligence subscriptions, customized research reports and consulting services.
+Before building any of these businesses, validate customer demand, secure your first paying client and calculate your operating costs. Build around a real business problem, not just an interesting AI tool.
+
 -------------------------------------------------
+HABITS I STOLE FROM POLITICIANS TO GROW MY BUSINESS.GRAB THEM👇
+
+1. Stay visible even when you're not selling.
+Politicians don't wait until election day to start campaigning. Build familiarity with your audience long before you ask them to buy anything.
+
+2. Repeat your message.
+Politicians repeat their core message until people associate them with it. Stop changing your message every week. Become known for something specific.
+
+3. Build a loyal community.
+Politicians understand the value of loyal supporters. Build relationships with customers who will recommend, defend and promote your business without being paid.
+
+4. Sell the future.
+Politicians campaign on what tomorrow could look like. Show customers how your product or service can improve their lives.
+
+5. Turn criticism into an opportunity.
+Experienced politicians use criticism as an opportunity to address concerns and demonstrate their competence. Do the same when your business receives negative feedback.
+
+6. Build strategic alliances.
+Politicians rarely succeed alone. Partner with people who have complementary skills, established networks and access to your ideal customers.
+
+7. Speak the language of your audience.
+Politicians adapt their communication to the people they're addressing. Stop using complicated industry terminology when your customers need simple answers.
+
+8. Study your competition.
+Politicians examine their opponents' strengths and weaknesses. Understand what your competitors do well and where their customers remain dissatisfied.
+
+9. Show up where the people are.
+Politicians attend community gatherings because visibility builds familiarity. Go where your customers already spend their time.
+
+10. Think beyond the next election.
+Build your business with a long-term reputation in mind. Short-term profits aren't worth sacrificing years of customer trust.
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
