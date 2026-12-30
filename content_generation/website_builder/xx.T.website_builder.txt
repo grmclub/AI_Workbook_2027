@@ -323,6 +323,28 @@ Repeat the failed test after making the correction.
 Clearly distinguish tests you actually performed from those I still need to perform manually.
 Do not claim that a feature is working unless you have sufficient evidence."
 -------------------------------------------------
+Claude can build an agent that roasts ur website in 30 sec
+
+
+1. THE 5-SECOND TEST
+"Act as a first-time visitor who just clicked your link. My website is [URL or paste the top of the page]. Give yourself 5 seconds and answer in one line each: What is being sold? Who is it for? Why should I trust it? What do I do next? Then tell me exactly where my eyes got confused, which word made you doubt it, and rate first-impression clarity 1–10. If you can't answer any question in 5 seconds, write the sentence that should replace my headline."
+Why: Visitors decide in seconds — your headline has to do the selling before they scroll.
+
+2. THE COPY ROAST
+"Act as a direct-response copywriter with no patience for fluff. Paste-roast every line of homepage and about-page copy [paste text]. Flag every buzzword, vague claim, feature nobody asked about, sentence that sounds AI-written, and promise with zero proof. Then rewrite my headline and subheadline in 3 versions — specific, painful-problem, results-first — and pick the one you'd bet money on."
+Why: Most websites don't lose visitors to design — they lose them to copy that says nothing.
+
+3. THE TRUST ROAST
+"Act as a skeptical buyer who has been burned before. Look at my page [URL/paste]: tell me what's missing that makes you hesitate — reviews, real photos, founder story, results, guarantees, contact info, privacy or pricing transparency. Rank the 5 trust killers by how many buyers they scare off, and give me the exact one-line fix or asset to add for each. End with the single trust element that would change your mind fastest."
+Why: People don't buy from the best website — they buy from the one that feels safest.
+
+4. THE THUMB TEST
+"Act as someone opening my site on a phone with one hand and 3% battery. Walk through the mobile version of [URL/paste screenshots]: is the headline readable without zooming, is the CTA visible early, do buttons look tap-friendly, do forms ask for too much, does anything pop up too soon, and does it feel fast? List the 5 friction points in order of how many buyers they lose, with the exact quick fix for each."
+Why: Most traffic is mobile and impatient — a broken thumb experience kills clicks before your copy even gets read.
+
+5. THE 10-MINUTE FIX LIST
+"Act as my website editor. Turn all 4 roasts into a do-it-this-week plan: the 5 highest-impact fixes ranked by effort, the exact new copy or change for each, and a realistic 10-minute version of the top fix I can do right now. Give me a before/after scorecard (clarity, trust, desire, ease of action — out of 10) and the 3 things I should ignore for now because they don't move sales."
+Why: A roast is cheap entertainment until it turns into five edits you can finish before lunch.
 -------------------------------------------------
 -------------------------------------------------
 -------------------------------------------------
